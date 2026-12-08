@@ -1,0 +1,13 @@
+CategoryID,CategoryName,ShortName,Family,FamilySort,Priority,IsPriority,SortOrder,Complexity,USDSharePct,SourcingWeeks,MobilizationWeeks,LabourPct,EquipmentPct,FuelPct,MaterialsPct,CapacityPool,Notes
+MAJ,Major Projects,Major,Capital Projects,1,Priority,True,1,80,25.0,26,12,45.0,20.0,7.0,28.0,National,Mainline construction spreads for large pipeline projects.
+CORE,Core Construction,Core,Capital Projects,1,Priority,True,2,60,20.0,16,8,50.0,15.0,5.0,30.0,National,"Station and facility construction, smaller capital scopes."
+HDD,Horizontal Directional Drilling,HDD,Capital Projects,1,Standard,False,3,75,30.0,14,10,35.0,35.0,12.0,18.0,National,"Trenchless crossings of rivers, roads and wetlands."
+HOT,Hot Tapping,Hot Tap,Capital Projects,1,Priority,True,4,85,40.0,10,6,45.0,15.0,5.0,35.0,National,Live-line tie-ins and line stops; few qualified specialists.
+ELEC,Electrical Construction,Electrical,Capital Projects,1,Priority,True,5,65,35.0,16,8,55.0,8.0,3.0,34.0,National,"Station power, motor control and instrumentation installation."
+COMM,Commissioning,Commissioning,Capital Projects,1,Standard,False,6,55,10.0,10,4,70.0,10.0,3.0,17.0,National,"Pre-commissioning, start-up and handover support."
+PMS,Pipeline Maintenance Std,Maint. Std,Integrity & Maintenance,2,Standard,False,7,35,5.0,12,4,50.0,25.0,10.0,15.0,Region,Routine right-of-way and pipeline maintenance.
+CDIG,Complex Digs,Complex Digs,Integrity & Maintenance,2,Priority,True,8,70,10.0,12,6,45.0,28.0,9.0,18.0,Region,"Deep or constrained excavations, often with sleeves or cut-outs."
+IDIG,Integrity Digs,Integrity Digs,Integrity & Maintenance,2,Priority,True,9,45,5.0,10,4,50.0,27.0,11.0,12.0,Region,Investigative excavations driven by in-line inspection results.
+GEO,Geohazards,Geohazards,Integrity & Maintenance,2,Standard,False,10,60,5.0,12,6,45.0,35.0,10.0,10.0,Region,Slope stabilization and ground-movement mitigation.
+HYD,Hydrohazards,Hydrohazards,Integrity & Maintenance,2,Standard,False,11,60,5.0,12,6,45.0,35.0,10.0,10.0,Region,"Water-crossing protection: scour, erosion and flood mitigation."
+TANK,"Tanks Maintenance, Cleaning, Mechanical Repair & Coatings",Tanks,Tanks,3,Priority,True,12,55,15.0,14,6,55.0,12.0,5.0,28.0,Service line,"Tank outages: cleaning, inspection repairs, maintenance and coatings."

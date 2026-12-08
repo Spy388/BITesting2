@@ -1,0 +1,109 @@
+ItemID,ProjectID,ScopeID,CategoryID,RegionID,Item,Supplier,LeadTimeWeeks,RequiredOnSiteDate,OrderByDate,OrderDate,Status,ValueCAD,DaysToOrderBy,OrderFlag,OrderByMonth
+LL-0001,PRJ-001,PS-0001,MAJ,AB,Line pipe,Not yet ordered,42,2027-11-06,2027-01-11,,Not ordered,77358000.0,35,Order within 8 weeks,2027-01-01
+LL-0002,PRJ-001,PS-0001,MAJ,AB,Mainline valves,Quent Flow Controls,40,2027-11-06,2027-01-30,2026-11-19,Ordered,13100000.0,54,Ordered,2027-01-01
+LL-0003,PRJ-001,PS-0002,HDD,AB,Product pipe,Orsk Line Pipe Co.,41,2027-09-30,2026-12-17,2026-12-01,Ordered,5685000.0,10,Ordered,2026-12-01
+LL-0004,PRJ-001,PS-0003,HOT,AB,Hot tap & stopple fittings,Ulmo Pressure Products,21,2028-08-19,2028-03-25,2026-11-22,Ordered,3208000.0,474,Ordered,2028-03-01
+LL-0005,PRJ-001,PS-0004,ELEC,AB,Switchgear,Not yet ordered,60,2028-02-29,2027-01-05,,Not ordered,10950000.0,29,Order within 8 weeks,2027-01-01
+LL-0006,PRJ-001,PS-0004,ELEC,AB,Power transformer,Not yet ordered,60,2028-02-29,2027-01-05,,Not ordered,11914000.0,29,Order within 8 weeks,2027-01-01
+LL-0007,PRJ-001,PS-0004,ELEC,AB,Motor control centres,Not yet ordered,38,2028-02-29,2027-06-08,,Not ordered,4322000.0,183,On track,2027-06-01
+LL-0008,PRJ-001,PS-0005,CORE,AB,Station valves,Not yet ordered,33,2027-11-24,2027-04-07,,Not ordered,3011000.0,121,On track,2027-04-01
+LL-0009,PRJ-001,PS-0005,CORE,AB,Pump packages,Not yet ordered,45,2027-11-24,2027-01-13,,Not ordered,6597000.0,37,Order within 8 weeks,2027-01-01
+LL-0010,PRJ-002,PS-0007,CORE,AB,Station valves,Quent Flow Controls,32,2027-04-30,2026-09-18,2026-09-16,Ordered,5239000.0,-80,Ordered,2026-09-01
+LL-0011,PRJ-002,PS-0007,CORE,AB,Pump packages,Torsk Pumps,53,2027-04-30,2026-04-24,2026-04-16,Ordered,9600000.0,-227,Ordered,2026-04-01
+LL-0012,PRJ-002,PS-0008,ELEC,AB,Switchgear,Not yet ordered,14,2027-04-12,2027-01-04,,Not ordered,7572000.0,28,Order within 8 weeks,2027-01-01
+LL-0013,PRJ-002,PS-0008,ELEC,AB,Power transformer,Not yet ordered,20,2027-04-12,2026-11-23,,Not ordered,8185000.0,-14,Overdue,2026-11-01
+LL-0014,PRJ-002,PS-0008,ELEC,AB,Motor control centres,Brennick Electric Systems,36,2027-04-12,2026-08-03,2026-07-16,Ordered,2265000.0,-126,Ordered,2026-08-01
+LL-0015,PRJ-002,PS-0009,HOT,AB,Hot tap & stopple fittings,Not yet ordered,25,2027-10-23,2027-05-01,,Not ordered,1789000.0,145,On track,2027-05-01
+LL-0016,PRJ-003,PS-0011,MAJ,BC,Line pipe,Orsk Line Pipe Co.,41,2027-02-25,2026-05-14,2026-04-24,Ordered,70170000.0,-207,Ordered,2026-05-01
+LL-0017,PRJ-003,PS-0011,MAJ,BC,Mainline valves,Quent Flow Controls,33,2027-02-25,2026-07-09,2026-07-03,Ordered,7707000.0,-151,Ordered,2026-07-01
+LL-0018,PRJ-003,PS-0012,HDD,BC,Product pipe,Orsk Line Pipe Co.,38,2027-01-18,2026-04-27,2026-03-26,Ordered,3688000.0,-224,Ordered,2026-04-01
+LL-0019,PRJ-003,PS-0013,HOT,BC,Hot tap & stopple fittings,Ulmo Pressure Products,17,2027-10-24,2027-06-27,2026-11-16,Ordered,1896000.0,202,Ordered,2027-06-01
+LL-0020,PRJ-003,PS-0014,ELEC,BC,Switchgear,Brennick Electric Systems,49,2027-07-01,2026-07-23,2026-06-29,Ordered,7176000.0,-137,Ordered,2026-07-01
+LL-0021,PRJ-003,PS-0014,ELEC,BC,Power transformer,Ivermark Power,86,2027-07-01,2025-11-06,2025-10-10,Ordered,6185000.0,-396,Ordered,2025-11-01
+LL-0022,PRJ-003,PS-0014,ELEC,BC,Motor control centres,Brennick Electric Systems,34,2027-07-01,2026-11-05,2026-10-08,Ordered,2665000.0,-32,Ordered,2026-11-01
+LL-0023,PRJ-003,PS-0015,CORE,BC,Station valves,Delmarr Valve Works,35,2027-04-06,2026-08-04,2026-08-04,Ordered,2741000.0,-125,Ordered,2026-08-01
+LL-0024,PRJ-003,PS-0015,CORE,BC,Pump packages,Torsk Pumps,52,2027-04-06,2026-04-07,2026-04-07,Ordered,5474000.0,-244,Ordered,2026-04-01
+LL-0025,PRJ-013,PS-0055,HOT,SK,Hot tap & stopple fittings,Kerrow Fittings,22,2026-03-28,2025-10-25,2025-10-03,Ordered,704000.0,-408,Ordered,2025-10-01
+LL-0026,PRJ-014,PS-0059,HOT,MB,Hot tap & stopple fittings,Ulmo Pressure Products,27,2026-01-31,2025-07-26,2025-07-21,Ordered,1495000.0,-499,Ordered,2025-07-01
+LL-0027,PRJ-015,PS-0065,HOT,ON,Hot tap & stopple fittings,Ulmo Pressure Products,19,2026-05-25,2026-01-12,2025-12-25,Ordered,1041000.0,-329,Ordered,2026-01-01
+LL-0028,PRJ-016,PS-0067,CORE,MB,Station valves,Quent Flow Controls,30,2025-12-26,2025-05-30,2025-04-24,Ordered,4678000.0,-556,Ordered,2025-05-01
+LL-0029,PRJ-016,PS-0067,CORE,MB,Pump packages,Halbrook Rotating Equipment,46,2025-12-26,2025-02-07,2025-01-13,Ordered,12073000.0,-668,Ordered,2025-02-01
+LL-0030,PRJ-016,PS-0068,ELEC,MB,Switchgear,Brennick Electric Systems,49,2025-12-28,2025-01-19,2025-01-07,Ordered,6392000.0,-687,Ordered,2025-01-01
+LL-0031,PRJ-016,PS-0068,ELEC,MB,Power transformer,Calloway-Sten Transformers,73,2025-12-28,2024-08-04,2024-08-03,Ordered,7564000.0,-855,Ordered,2024-08-01
+LL-0032,PRJ-016,PS-0068,ELEC,MB,Motor control centres,Brennick Electric Systems,33,2025-12-28,2025-05-11,2025-05-08,Ordered,2312000.0,-575,Ordered,2025-05-01
+LL-0033,PRJ-016,PS-0069,HOT,MB,Hot tap & stopple fittings,Ulmo Pressure Products,28,2026-04-20,2025-10-06,2025-10-06,Ordered,2597000.0,-427,Ordered,2025-10-01
+LL-0034,PRJ-017,PS-0071,MAJ,GC,Line pipe,Orsk Line Pipe Co.,44,2026-03-04,2025-04-30,2025-04-30,Ordered,53433000.0,-586,Ordered,2025-04-01
+LL-0035,PRJ-017,PS-0071,MAJ,GC,Mainline valves,Delmarr Valve Works,32,2026-03-04,2025-07-23,2025-06-28,Ordered,7970000.0,-502,Ordered,2025-07-01
+LL-0036,PRJ-017,PS-0072,HDD,GC,Product pipe,Varnholt Tube Mills,45,2026-02-04,2025-03-26,2025-02-26,Ordered,3175000.0,-621,Ordered,2025-03-01
+LL-0037,PRJ-017,PS-0073,HOT,GC,Hot tap & stopple fittings,Kerrow Fittings,19,2026-09-22,2026-05-12,2026-04-18,Ordered,1748000.0,-209,Ordered,2026-05-01
+LL-0038,PRJ-017,PS-0074,ELEC,GC,Switchgear,Brennick Electric Systems,55,2026-06-30,2025-06-10,2025-05-23,Ordered,5803000.0,-545,Ordered,2025-06-01
+LL-0039,PRJ-017,PS-0074,ELEC,GC,Power transformer,Calloway-Sten Transformers,81,2026-06-30,2024-12-10,2024-11-13,Ordered,6052000.0,-727,Ordered,2024-12-01
+LL-0040,PRJ-017,PS-0074,ELEC,GC,Motor control centres,Brennick Electric Systems,39,2026-06-30,2025-09-30,2025-09-22,Ordered,2077000.0,-433,Ordered,2025-09-01
+LL-0041,PRJ-017,PS-0075,CORE,GC,Station valves,Delmarr Valve Works,34,2026-03-21,2025-07-26,2025-06-28,Ordered,1814000.0,-499,Ordered,2025-07-01
+LL-0042,PRJ-017,PS-0075,CORE,GC,Pump packages,Halbrook Rotating Equipment,50,2026-03-21,2025-04-05,2025-03-13,Ordered,3950000.0,-611,Ordered,2025-04-01
+LL-0043,PRJ-018,PS-0077,HOT,BC,Hot tap & stopple fittings,Kerrow Fittings,19,2026-06-28,2026-02-15,2026-02-08,Ordered,791000.0,-295,Ordered,2026-02-01
+LL-0044,PRJ-018,PS-0078,CORE,BC,Station valves,Quent Flow Controls,32,2026-06-21,2025-11-09,2025-10-22,Ordered,472000.0,-393,Ordered,2025-11-01
+LL-0045,PRJ-018,PS-0078,CORE,BC,Pump packages,Torsk Pumps,44,2026-06-21,2025-08-17,2025-08-17,Ordered,1020000.0,-477,Ordered,2025-08-01
+LL-0046,PRJ-019,PS-0079,CORE,SK,Station valves,Delmarr Valve Works,25,2026-09-21,2026-03-30,2026-02-21,Ordered,4961000.0,-252,Ordered,2026-03-01
+LL-0047,PRJ-019,PS-0079,CORE,SK,Pump packages,Halbrook Rotating Equipment,49,2026-09-21,2025-10-13,2025-09-29,Ordered,11121000.0,-420,Ordered,2025-10-01
+LL-0048,PRJ-019,PS-0080,ELEC,SK,Switchgear,Brennick Electric Systems,54,2026-10-06,2025-09-23,2025-09-22,Ordered,6525000.0,-440,Ordered,2025-09-01
+LL-0049,PRJ-019,PS-0080,ELEC,SK,Power transformer,Calloway-Sten Transformers,84,2026-10-06,2025-02-25,2025-01-27,Ordered,6864000.0,-650,Ordered,2025-02-01
+LL-0050,PRJ-019,PS-0080,ELEC,SK,Motor control centres,Aldmoor Power Products,38,2026-10-06,2026-01-13,2025-12-16,Ordered,2078000.0,-328,Ordered,2026-01-01
+LL-0051,PRJ-019,PS-0081,HOT,SK,Hot tap & stopple fittings,Kerrow Fittings,25,2027-06-30,2027-01-06,2026-12-02,Ordered,1543000.0,30,Ordered,2027-01-01
+LL-0052,PRJ-020,PS-0083,ELEC,SK,Switchgear,Brennick Electric Systems,50,2027-12-24,2027-01-08,2026-11-27,Ordered,2836000.0,32,Ordered,2027-01-01
+LL-0053,PRJ-020,PS-0083,ELEC,SK,Power transformer,Ivermark Power,77,2027-12-24,2026-07-03,2026-06-17,Ordered,3656000.0,-157,Ordered,2026-07-01
+LL-0054,PRJ-020,PS-0083,ELEC,SK,Motor control centres,Not yet ordered,30,2027-12-24,2027-05-28,,Not ordered,1581000.0,172,On track,2027-05-01
+LL-0055,PRJ-021,PS-0085,ELEC,SK,Switchgear,Brennick Electric Systems,48,2027-02-03,2026-03-04,2026-01-29,Ordered,2548000.0,-278,Ordered,2026-03-01
+LL-0056,PRJ-021,PS-0085,ELEC,SK,Power transformer,Ivermark Power,68,2027-02-03,2025-10-15,2025-09-17,Ordered,3295000.0,-418,Ordered,2025-10-01
+LL-0057,PRJ-021,PS-0085,ELEC,SK,Motor control centres,Brennick Electric Systems,37,2027-02-03,2026-05-20,2026-05-03,Ordered,1015000.0,-201,Ordered,2026-05-01
+LL-0058,PRJ-022,PS-0087,HOT,AB,Hot tap & stopple fittings,Kerrow Fittings,22,2027-01-25,2026-08-24,2026-08-21,Ordered,1840000.0,-105,Ordered,2026-08-01
+LL-0059,PRJ-022,PS-0088,CORE,AB,Station valves,Delmarr Valve Works,26,2027-01-28,2026-07-30,2026-07-18,Ordered,769000.0,-130,Ordered,2026-07-01
+LL-0060,PRJ-022,PS-0088,CORE,AB,Pump packages,Halbrook Rotating Equipment,46,2027-01-28,2026-03-12,2026-02-18,Ordered,1539000.0,-270,Ordered,2026-03-01
+LL-0061,PRJ-023,PS-0089,ELEC,AB,Switchgear,Aldmoor Power Products,53,2027-04-28,2026-04-22,2026-03-31,Ordered,3039000.0,-229,Ordered,2026-04-01
+LL-0062,PRJ-023,PS-0089,ELEC,AB,Power transformer,Ivermark Power,85,2027-04-28,2025-09-10,2025-08-10,Ordered,3782000.0,-453,Ordered,2025-09-01
+LL-0063,PRJ-023,PS-0089,ELEC,AB,Motor control centres,Brennick Electric Systems,40,2027-04-28,2026-07-22,2026-07-22,Ordered,1613000.0,-138,Ordered,2026-07-01
+LL-0064,PRJ-024,PS-0091,CORE,GC,Station valves,Not yet ordered,29,2028-07-23,2028-01-02,,Not ordered,1891000.0,391,On track,2028-01-01
+LL-0065,PRJ-024,PS-0091,CORE,GC,Pump packages,Not yet ordered,47,2028-07-23,2027-08-29,,Not ordered,3065000.0,265,On track,2027-08-01
+LL-0066,PRJ-024,PS-0092,ELEC,GC,Switchgear,Aldmoor Power Products,52,2028-08-03,2027-08-05,2026-11-09,Ordered,1437000.0,241,Ordered,2027-08-01
+LL-0067,PRJ-024,PS-0092,ELEC,GC,Power transformer,Not yet ordered,65,2028-08-03,2027-05-06,,Not ordered,1839000.0,150,On track,2027-05-01
+LL-0068,PRJ-024,PS-0092,ELEC,GC,Motor control centres,Brennick Electric Systems,32,2028-08-03,2027-12-23,2026-11-14,Ordered,617000.0,381,Ordered,2027-12-01
+LL-0069,PRJ-024,PS-0093,HOT,GC,Hot tap & stopple fittings,Kerrow Fittings,16,2028-11-18,2028-07-29,2026-11-19,Ordered,524000.0,600,Ordered,2028-07-01
+LL-0070,PRJ-025,PS-0095,ELEC,GL,Switchgear,Not yet ordered,47,2028-02-24,2027-04-01,,Not ordered,7960000.0,115,On track,2027-04-01
+LL-0071,PRJ-025,PS-0095,ELEC,GL,Power transformer,Calloway-Sten Transformers,73,2028-02-24,2026-10-01,2026-09-17,Ordered,9053000.0,-67,Ordered,2026-10-01
+LL-0072,PRJ-025,PS-0095,ELEC,GL,Motor control centres,Aldmoor Power Products,34,2028-02-24,2027-07-01,2026-11-05,Ordered,2891000.0,206,Ordered,2027-07-01
+LL-0073,PRJ-026,PS-0097,CORE,MB,Station valves,Not yet ordered,31,2028-07-27,2027-12-23,,Not ordered,4094000.0,381,On track,2027-12-01
+LL-0074,PRJ-026,PS-0097,CORE,MB,Pump packages,Not yet ordered,40,2028-07-27,2027-10-21,,Not ordered,12185000.0,318,On track,2027-10-01
+LL-0075,PRJ-026,PS-0098,ELEC,MB,Switchgear,Not yet ordered,46,2028-07-20,2027-09-02,,Not ordered,4235000.0,269,On track,2027-09-01
+LL-0076,PRJ-026,PS-0098,ELEC,MB,Power transformer,Not yet ordered,69,2028-07-20,2027-03-25,,Not ordered,5326000.0,108,On track,2027-03-01
+LL-0077,PRJ-026,PS-0098,ELEC,MB,Motor control centres,Not yet ordered,40,2028-07-20,2027-10-14,,Not ordered,1933000.0,311,On track,2027-10-01
+LL-0078,PRJ-026,PS-0099,HOT,MB,Hot tap & stopple fittings,Not yet ordered,17,2028-12-04,2028-08-07,,Not ordered,1886000.0,609,On track,2028-08-01
+LL-0079,PRJ-027,PS-0101,CORE,AB,Station valves,Not yet ordered,36,2028-04-17,2027-08-09,,Not ordered,2275000.0,245,On track,2027-08-01
+LL-0080,PRJ-027,PS-0101,CORE,AB,Pump packages,Torsk Pumps,51,2028-04-17,2027-04-26,2026-11-05,Ordered,3615000.0,140,Ordered,2027-04-01
+LL-0081,PRJ-027,PS-0102,ELEC,AB,Switchgear,Not yet ordered,49,2028-04-24,2027-05-17,,Not ordered,1857000.0,161,On track,2027-05-01
+LL-0082,PRJ-027,PS-0102,ELEC,AB,Power transformer,Calloway-Sten Transformers,83,2028-04-24,2026-09-21,2026-09-14,Ordered,1889000.0,-77,Ordered,2026-09-01
+LL-0083,PRJ-027,PS-0102,ELEC,AB,Motor control centres,Not yet ordered,35,2028-04-24,2027-08-23,,Not ordered,748000.0,259,On track,2027-08-01
+LL-0084,PRJ-027,PS-0103,HOT,AB,Hot tap & stopple fittings,Not yet ordered,20,2029-01-04,2028-08-17,,Not ordered,585000.0,619,On track,2028-08-01
+LL-0085,PRJ-028,PS-0105,ELEC,MB,Switchgear,Not yet ordered,55,2028-04-30,2027-04-11,,Not ordered,2041000.0,125,On track,2027-04-01
+LL-0086,PRJ-028,PS-0105,ELEC,MB,Power transformer,Ivermark Power,84,2028-04-30,2026-09-20,2026-09-06,Ordered,2881000.0,-78,Ordered,2026-09-01
+LL-0087,PRJ-028,PS-0105,ELEC,MB,Motor control centres,Not yet ordered,35,2028-04-30,2027-08-29,,Not ordered,1045000.0,265,On track,2027-08-01
+LL-0088,PRJ-029,PS-0107,CORE,GL,Station valves,Quent Flow Controls,29,2027-08-21,2027-01-30,2026-11-13,Ordered,1541000.0,54,Ordered,2027-01-01
+LL-0089,PRJ-029,PS-0107,CORE,GL,Pump packages,Torsk Pumps,42,2027-08-21,2026-10-31,2026-09-30,Ordered,2719000.0,-37,Ordered,2026-10-01
+LL-0090,PRJ-029,PS-0108,ELEC,GL,Switchgear,Brennick Electric Systems,48,2027-09-03,2026-10-02,2026-09-17,Ordered,1813000.0,-66,Ordered,2026-10-01
+LL-0091,PRJ-029,PS-0108,ELEC,GL,Power transformer,Calloway-Sten Transformers,73,2027-09-03,2026-04-10,2026-03-24,Ordered,2068000.0,-241,Ordered,2026-04-01
+LL-0092,PRJ-029,PS-0108,ELEC,GL,Motor control centres,Not yet ordered,39,2027-09-03,2026-12-04,,Not ordered,589000.0,-3,Overdue,2026-12-01
+LL-0093,PRJ-029,PS-0109,HOT,GL,Hot tap & stopple fittings,Not yet ordered,25,2028-07-22,2028-01-29,,Not ordered,481000.0,418,On track,2028-01-01
+LL-0094,PRJ-030,PS-0111,CORE,MB,Station valves,Not yet ordered,30,2028-05-23,2027-10-26,,Not ordered,3162000.0,323,On track,2027-10-01
+LL-0095,PRJ-030,PS-0111,CORE,MB,Pump packages,Not yet ordered,51,2028-05-23,2027-06-01,,Not ordered,7130000.0,176,On track,2027-06-01
+LL-0096,PRJ-030,PS-0112,ELEC,MB,Switchgear,Not yet ordered,52,2028-05-23,2027-05-25,,Not ordered,4561000.0,169,On track,2027-05-01
+LL-0097,PRJ-030,PS-0112,ELEC,MB,Power transformer,Calloway-Sten Transformers,77,2028-05-23,2026-12-01,2026-11-15,Ordered,5409000.0,-6,Ordered,2026-12-01
+LL-0098,PRJ-030,PS-0112,ELEC,MB,Motor control centres,Not yet ordered,41,2028-05-23,2027-08-10,,Not ordered,1490000.0,246,On track,2027-08-01
+LL-0099,PRJ-030,PS-0113,HOT,MB,Hot tap & stopple fittings,Not yet ordered,26,2028-12-31,2028-07-02,,Not ordered,985000.0,573,On track,2028-07-01
+LL-0100,PRJ-031,PS-0115,CORE,AB,Station valves,Not yet ordered,26,2028-05-23,2027-11-23,,Not ordered,4595000.0,351,On track,2027-11-01
+LL-0101,PRJ-031,PS-0115,CORE,AB,Pump packages,Halbrook Rotating Equipment,41,2028-05-23,2027-08-10,2026-11-22,Ordered,10433000.0,246,Ordered,2027-08-01
+LL-0102,PRJ-031,PS-0116,ELEC,AB,Switchgear,Not yet ordered,55,2028-05-21,2027-05-02,,Not ordered,4459000.0,146,On track,2027-05-01
+LL-0103,PRJ-031,PS-0116,ELEC,AB,Power transformer,Calloway-Sten Transformers,85,2028-05-21,2026-10-04,2026-09-24,Ordered,5478000.0,-64,Ordered,2026-10-01
+LL-0104,PRJ-031,PS-0116,ELEC,AB,Motor control centres,Not yet ordered,33,2028-05-21,2027-10-03,,Not ordered,2470000.0,300,On track,2027-10-01
+LL-0105,PRJ-031,PS-0117,HOT,AB,Hot tap & stopple fittings,Not yet ordered,25,2028-09-17,2028-03-26,,Not ordered,1063000.0,475,On track,2028-03-01
+LL-0106,PRJ-032,PS-0119,ELEC,GL,Switchgear,Not yet ordered,45,2028-04-26,2027-06-16,,Not ordered,8594000.0,191,On track,2027-06-01
+LL-0107,PRJ-032,PS-0119,ELEC,GL,Power transformer,Not yet ordered,63,2028-04-26,2027-02-10,,Not ordered,7707000.0,65,On track,2027-02-01
+LL-0108,PRJ-032,PS-0119,ELEC,GL,Motor control centres,Not yet ordered,36,2028-04-26,2027-08-18,,Not ordered,3400000.0,254,On track,2027-08-01

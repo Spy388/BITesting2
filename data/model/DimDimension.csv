@@ -1,0 +1,6 @@
+Dimension,DimensionOrder,Weight,WeightLabel,Description
+Engineering,1,0.1,10%,Technical complexity and how complete the scope definition is for upcoming work.
+Supply Chain,2,0.15,15%,"Contractor capacity versus demand, spend concentration, bid turnout and contract coverage."
+Market,3,0.4,40%,Cost pressure: 12-month change in the public price and wage indices linked to the sub-category's cost mix.
+Quality,4,0.15,15%,"Contractor non-conformances (NCRs), safety (TRIF) and change orders over the last four quarters, weighted by spend."
+Schedule,5,0.2,20%,"Float left to source and mobilize before work is needed, long-lead orders, peak-season crew load and contractor on-time delivery."

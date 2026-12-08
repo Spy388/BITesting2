@@ -1,0 +1,115 @@
+ContractID,ContractType,ContractorID,CategoryID,ServiceLine,StartDate,ExpiryDate,PricingType,EscalationIndicatorID,EscalationCapPct,FuelSurcharge,FXClause,ShareOfWallet,Term,ProjectID,Status,Last12mSpendCAD,MonthsToExpiry,ExpiryMonth
+MSA-001,Master services agreement,C-050,CORE,,2025-02-08,2028-02-07,Fixed rate card,,,Yes,Yes,0.27382539047765503,1,,Active,0.0,14.0,2028-02-01
+MSA-002,Master services agreement,C-052,CORE,,2023-12-30,2026-12-29,Cost-reimbursable,,,Yes,No,0.21821848235107383,1,,Expiring within 6 months,9085000.0,0.7,2026-12-01
+MSA-003,Master services agreement,C-009,CORE,,2023-12-05,2026-12-04,Index-linked escalation,LAB-PLUMBER,4.0,No,No,0.19003888234737554,1,,Expired,0.0,-0.1,2026-12-01
+MSA-004,Master services agreement,C-009,CORE,,2026-12-05,2029-12-04,Index-linked escalation,LAB-PLUMBER,4.0,Yes,No,0.19003888234737554,2,,Active,0.0,35.9,2029-12-01
+MSA-005,Master services agreement,C-011,CORE,,2024-07-28,2027-07-27,Cost-reimbursable,,,Yes,No,0.1703994076033568,1,,Active,0.0,7.6,2027-07-01
+MSA-006,Master services agreement,C-010,CORE,,2023-03-19,2026-03-18,Fixed rate card,,,No,No,0.14751783722053877,1,,Expired,0.0,-8.7,2026-03-01
+MSA-007,Master services agreement,C-010,CORE,,2026-03-19,2029-03-18,Fixed rate card,,,Yes,No,0.14751783722053877,2,,Active,0.0,27.3,2029-03-01
+MSA-008,Master services agreement,C-017,HOT,,2024-08-01,2027-07-31,Index-linked escalation,LAB-PLUMBER,4.0,Yes,No,0.6989247311827956,1,,Active,43196500.0,7.8,2027-07-01
+MSA-009,Master services agreement,C-018,HOT,,2023-07-27,2026-07-26,Fixed rate card,,,No,Yes,0.1935483870967742,1,,Expired,0.0,-4.4,2026-07-01
+MSA-010,Master services agreement,C-018,HOT,,2026-07-27,2029-07-26,Fixed rate card,,,No,No,0.1935483870967742,2,,Active,0.0,31.6,2029-07-01
+MSA-011,Master services agreement,C-019,HOT,,2023-05-24,2028-05-23,Fixed rate card,,,No,No,0.1075268817204301,1,,Active,0.0,17.5,2028-05-01
+MSA-012,Master services agreement,C-023,ELEC,,2025-03-01,2028-02-29,Index-linked escalation,LAB-ELECTRICIAN,4.0,Yes,Yes,0.23722988695235755,1,,Active,0.0,14.8,2028-02-01
+MSA-013,Master services agreement,C-020,ELEC,,2023-05-24,2026-05-23,Fixed rate card,,,No,No,0.20336567985856097,1,,Expired,0.0,-6.5,2026-05-01
+MSA-014,Master services agreement,C-020,ELEC,,2026-05-24,2029-05-23,Fixed rate card,,,Yes,No,0.20336567985856097,2,,Active,0.0,29.5,2029-05-01
+MSA-015,Master services agreement,C-025,ELEC,,2022-08-24,2025-08-23,Index-linked escalation,LAB-ELECTRICIAN,5.0,Yes,Yes,0.1929099927405794,1,,Expired,0.0,-15.5,2025-08-01
+MSA-016,Master services agreement,C-025,ELEC,,2025-08-24,2028-08-23,Index-linked escalation,LAB-ELECTRICIAN,3.0,Yes,No,0.1929099927405794,2,,Active,0.0,20.5,2028-08-01
+MSA-017,Master services agreement,C-024,ELEC,,2023-03-16,2026-03-15,Index-linked escalation,LAB-ELECTRICIAN,4.0,No,No,0.18552588723293092,1,,Expired,0.0,-8.8,2026-03-01
+MSA-018,Master services agreement,C-024,ELEC,,2026-03-16,2029-03-15,Index-linked escalation,LAB-ELECTRICIAN,4.0,Yes,No,0.18552588723293092,2,,Active,0.0,27.2,2029-03-01
+MSA-019,Master services agreement,C-022,ELEC,,2022-05-02,2027-05-01,Fixed rate card,,,No,No,0.1809685532155712,1,,Expiring within 6 months,8754000.0,4.8,2027-05-01
+MSA-020,Master services agreement,C-020,COMM,,2023-05-29,2026-05-28,Index-linked escalation,LAB-ELECTRICIAN,5.0,No,No,0.20746019467609333,1,,Expired,11788000.0,-6.3,2026-05-01
+MSA-021,Master services agreement,C-020,COMM,,2026-05-29,2029-05-28,Index-linked escalation,LAB-ELECTRICIAN,3.0,Yes,Yes,0.20746019467609333,2,,Active,0.0,29.7,2029-05-01
+MSA-022,Master services agreement,C-011,COMM,,2023-04-22,2026-04-21,Fixed rate card,,,Yes,No,0.20674419760906257,1,,Expired,0.0,-7.6,2026-04-01
+MSA-023,Master services agreement,C-011,COMM,,2026-04-22,2029-04-21,Fixed rate card,,,No,Yes,0.20674419760906257,2,,Active,3288750.0,28.4,2029-04-01
+MSA-024,Master services agreement,C-022,COMM,,2024-09-04,2029-09-03,Fixed rate card,,,Yes,No,0.20469972111661786,1,,Active,4003000.0,32.9,2029-09-01
+MSA-025,Master services agreement,C-023,COMM,,2023-10-25,2026-10-24,Fixed rate card,,,No,No,0.19145767594841234,1,,Expired,0.0,-1.4,2026-10-01
+MSA-026,Master services agreement,C-023,COMM,,2026-10-25,2029-10-24,Fixed rate card,,,No,No,0.19145767594841234,2,,Active,0.0,34.6,2029-10-01
+MSA-027,Master services agreement,C-026,COMM,,2023-01-10,2026-01-09,Cost-reimbursable,,,No,No,0.18963821064981387,1,,Expired,0.0,-10.9,2026-01-01
+MSA-028,Master services agreement,C-026,COMM,,2026-01-10,2029-01-09,Cost-reimbursable,,,No,No,0.18963821064981387,2,,Active,21110000.0,25.1,2029-01-01
+MSA-029,Master services agreement,C-037,PMS,,2022-09-12,2024-10-31,Fixed rate card,,,No,Yes,0.22498610029584828,1,,Expired,0.0,-25.2,2024-10-01
+MSA-030,Master services agreement,C-037,PMS,,2024-11-01,2027-10-31,Fixed rate card,,,Yes,No,0.22498610029584828,2,,Active,21461800.0,10.8,2027-10-01
+MSA-031,Master services agreement,C-050,PMS,,2024-10-30,2027-10-29,Fixed rate card,,,Yes,No,0.22369308648138408,1,,Active,3902000.0,10.7,2027-10-01
+MSA-032,Master services agreement,C-052,PMS,,2023-12-31,2026-12-30,Index-linked escalation,LAB-LABOURER,5.0,No,No,0.22171414704553788,1,,Expiring within 6 months,7196200.0,0.8,2026-12-01
+MSA-033,Master services agreement,C-032,PMS,,2024-09-06,2029-09-05,Index-linked escalation,LAB-LABOURER,5.0,Yes,Yes,0.16535485951654882,1,,Active,9325900.0,33.0,2029-09-01
+MSA-034,Master services agreement,C-029,PMS,,2024-07-16,2027-07-15,Fixed rate card,,,No,Yes,0.16425180666068098,1,,Active,5644100.0,7.2,2027-07-01
+MSA-035,Master services agreement,C-028,CDIG,,2024-07-30,2029-07-29,Cost-reimbursable,,,Yes,No,0.349777352733827,1,,Active,9577700.0,31.7,2029-07-01
+MSA-036,Master services agreement,C-032,CDIG,,2024-05-13,2027-05-12,Fixed rate card,,,No,No,0.2400313021659966,1,,Expiring within 6 months,5093500.0,5.1,2027-05-01
+MSA-037,Master services agreement,C-029,CDIG,,2024-01-17,2029-01-16,Fixed rate card,,,Yes,No,0.15361703738102483,1,,Active,3091100.0,25.3,2029-01-01
+MSA-038,Master services agreement,C-035,CDIG,,2024-07-18,2027-07-17,Fixed rate card,,,No,No,0.1349538223804253,1,,Active,6387700.0,7.3,2027-07-01
+MSA-039,Master services agreement,C-033,CDIG,,2024-11-15,2027-11-14,Fixed rate card,,,No,No,0.1216204853387263,1,,Active,948400.0,11.2,2027-11-01
+MSA-040,Master services agreement,C-028,IDIG,,2024-05-01,2027-04-30,Fixed rate card,,,No,No,0.2517112050171883,1,,Expiring within 6 months,12185100.0,4.7,2027-04-01
+MSA-041,Master services agreement,C-035,IDIG,,2023-05-11,2026-05-10,Index-linked escalation,LAB-LABOURER,3.0,Yes,Yes,0.23310917884530416,1,,Expired,1662700.0,-6.9,2026-05-01
+MSA-042,Master services agreement,C-035,IDIG,,2026-05-11,2029-05-10,Index-linked escalation,LAB-LABOURER,4.0,Yes,No,0.23310917884530416,2,,Active,4882800.0,29.1,2029-05-01
+MSA-043,Master services agreement,C-029,IDIG,,2025-01-11,2028-01-10,Fixed rate card,,,No,No,0.20134818985373604,1,,Active,3695500.0,13.1,2028-01-01
+MSA-044,Master services agreement,C-032,IDIG,,2024-12-22,2027-12-21,Cost-reimbursable,,,Yes,Yes,0.18491047709604397,1,,Active,12556600.0,12.5,2027-12-01
+MSA-045,Master services agreement,C-031,IDIG,,2022-03-02,2027-03-01,Index-linked escalation,LAB-LABOURER,3.0,No,No,0.1289209491877275,1,,Expiring within 6 months,1500800.0,2.8,2027-03-01
+MSA-046,Master services agreement,C-037,GEO,,2023-05-17,2028-05-16,Fixed rate card,,,Yes,Yes,0.23162927517548462,1,,Active,4746500.0,17.3,2028-05-01
+MSA-047,Master services agreement,C-052,GEO,,2024-10-26,2027-10-25,Index-linked escalation,LAB-LABOURER,5.0,No,Yes,0.23016746158516638,1,,Active,5118200.0,10.6,2027-10-01
+MSA-048,Master services agreement,C-050,GEO,,2024-11-28,2027-11-27,Index-linked escalation,LAB-LABOURER,4.0,Yes,No,0.22120366731558153,1,,Active,3107700.0,11.7,2027-11-01
+MSA-049,Master services agreement,C-051,GEO,,2023-07-02,2026-07-01,Fixed rate card,,,Yes,No,0.1609883454745203,1,,Expired,1912600.0,-5.2,2026-07-01
+MSA-050,Master services agreement,C-051,GEO,,2026-07-02,2029-07-01,Fixed rate card,,,No,Yes,0.1609883454745203,2,,Active,1028300.0,30.8,2029-07-01
+MSA-051,Master services agreement,C-039,GEO,,2023-07-10,2026-07-09,Index-linked escalation,LAB-LABOURER,4.0,Yes,Yes,0.15601125044924719,1,,Expired,1275700.0,-5.0,2026-07-01
+MSA-052,Master services agreement,C-039,GEO,,2026-07-10,2029-07-09,Index-linked escalation,LAB-LABOURER,3.0,Yes,No,0.15601125044924719,2,,Active,405800.0,31.0,2029-07-01
+MSA-053,Master services agreement,C-037,HYD,,2022-11-07,2025-11-06,Fixed rate card,,,Yes,Yes,0.37795382269838546,1,,Expired,0.0,-13.0,2025-11-01
+MSA-054,Master services agreement,C-037,HYD,,2025-11-07,2028-11-06,Fixed rate card,,,No,Yes,0.37795382269838546,2,,Active,7006500.0,23.0,2028-11-01
+MSA-055,Master services agreement,C-039,HYD,,2024-03-02,2027-03-01,Cost-reimbursable,,,No,No,0.1923811650830737,1,,Expiring within 6 months,2038400.0,2.8,2027-03-01
+MSA-056,Master services agreement,C-040,HYD,,2022-12-07,2027-12-06,Fixed rate card,,,Yes,No,0.18376589686568134,1,,Active,2152700.0,12.0,2027-12-01
+MSA-057,Master services agreement,C-038,HYD,,2024-05-18,2027-05-17,Fixed rate card,,,No,No,0.1467858029535487,1,,Expiring within 6 months,2074600.0,5.3,2027-05-01
+MSA-058,Master services agreement,C-036,HYD,,2024-05-13,2029-05-12,Fixed rate card,,,Yes,No,0.09911331239931077,1,,Active,483000.0,29.1,2029-05-01
+MSA-059,Master services agreement,C-041,TANK,Cleaning,2023-08-28,2028-08-27,Fixed rate card,,,Yes,Yes,0.38580104514199576,1,,Active,2022000.0,20.7,2028-08-01
+MSA-060,Master services agreement,C-044,TANK,Cleaning,2022-06-27,2027-06-26,Fixed rate card,,,Yes,No,0.3807597451211124,1,,Active,3829833.0,6.6,2027-06-01
+MSA-061,Master services agreement,C-046,TANK,Cleaning,2023-07-27,2026-07-26,Fixed rate card,,,No,No,0.23343920973689194,1,,Expired,0.0,-4.4,2026-07-01
+MSA-062,Master services agreement,C-046,TANK,Cleaning,2026-07-27,2029-07-26,Fixed rate card,,,Yes,Yes,0.23343920973689194,2,,Active,0.0,31.6,2029-07-01
+MSA-063,Master services agreement,C-048,TANK,Maintenance,2022-03-30,2025-03-29,Fixed rate card,,,Yes,No,0.4276881586325574,1,,Expired,0.0,-20.3,2025-03-01
+MSA-064,Master services agreement,C-048,TANK,Maintenance,2025-03-30,2028-03-29,Fixed rate card,,,No,No,0.4276881586325574,2,,Active,1333667.0,15.7,2028-03-01
+MSA-065,Master services agreement,C-041,TANK,Maintenance,2024-08-11,2027-08-10,Fixed rate card,,,No,No,0.39168151968948967,1,,Active,237000.0,8.1,2027-08-01
+MSA-066,Master services agreement,C-043,TANK,Maintenance,2025-02-13,2028-02-12,Index-linked escalation,LAB-PAINTER,4.0,No,No,0.180630321677953,1,,Active,941000.0,14.2,2028-02-01
+MSA-067,Master services agreement,C-045,TANK,Mechanical Repair,2023-07-30,2028-07-29,Fixed rate card,,,No,Yes,0.390663014854468,1,,Active,845000.0,19.7,2028-07-01
+MSA-068,Master services agreement,C-048,TANK,Mechanical Repair,2024-08-04,2029-08-03,Cost-reimbursable,,,No,Yes,0.3225318029992693,1,,Active,4920000.0,31.9,2029-08-01
+MSA-069,Master services agreement,C-043,TANK,Mechanical Repair,2024-03-17,2027-03-16,Fixed rate card,,,Yes,No,0.28680518214626277,1,,Expiring within 6 months,1610000.0,3.3,2027-03-01
+MSA-070,Master services agreement,C-044,TANK,Coatings,2024-04-01,2027-03-31,Fixed rate card,,,No,No,0.452384854487251,1,,Expiring within 6 months,4518933.0,3.7,2027-03-01
+MSA-071,Master services agreement,C-042,TANK,Coatings,2022-11-22,2027-11-21,Fixed rate card,,,No,Yes,0.33219346034978653,1,,Active,0.0,11.5,2027-11-01
+MSA-072,Master services agreement,C-047,TANK,Coatings,2023-02-16,2028-02-15,Fixed rate card,,,Yes,No,0.21542168516296248,1,,Active,1129167.0,14.3,2028-02-01
+PC-0001,Project contract,C-001,MAJ,,2026-11-09,2028-01-31,Unit rate,,,Yes,No,,1,PRJ-003,Active,0.0,13.8,2028-01-01
+PC-0002,Project contract,C-003,MAJ,,2022-12-28,2024-02-29,Lump sum,,,Yes,No,,1,PRJ-004,Closed,0.0,-33.2,2024-02-01
+PC-0003,Project contract,C-014,HDD,,2022-12-21,2023-11-30,Unit rate,,,Yes,No,,1,PRJ-004,Closed,0.0,-36.2,2023-11-01
+PC-0004,Project contract,C-017,HOT,,2023-09-14,2024-03-31,Lump sum,,,No,No,,1,PRJ-004,Closed,0.0,-32.2,2024-03-01
+PC-0005,Project contract,C-020,ELEC,,2023-05-25,2024-03-31,Unit rate,,,No,No,,1,PRJ-004,Closed,0.0,-32.2,2024-03-01
+PC-0006,Project contract,C-052,CORE,,2023-03-07,2024-03-31,Unit rate,,,No,No,,1,PRJ-004,Closed,0.0,-32.2,2024-03-01
+PC-0007,Project contract,C-003,MAJ,,2023-04-20,2024-06-30,Unit rate,,,Yes,No,,1,PRJ-005,Closed,0.0,-29.2,2024-06-01
+PC-0008,Project contract,C-013,HDD,,2023-04-30,2024-03-31,Unit rate,,,Yes,No,,1,PRJ-005,Closed,0.0,-32.2,2024-03-01
+PC-0009,Project contract,C-017,HOT,,2023-12-29,2024-07-31,Unit rate,,,No,No,,1,PRJ-005,Closed,0.0,-28.2,2024-07-01
+PC-0010,Project contract,C-020,ELEC,,2023-10-27,2024-07-31,Unit rate,,,No,No,,1,PRJ-005,Closed,0.0,-28.2,2024-07-01
+PC-0011,Project contract,C-052,CORE,,2023-06-16,2024-07-31,Cost-reimbursable,,,No,No,,1,PRJ-005,Closed,0.0,-28.2,2024-07-01
+PC-0012,Project contract,C-009,CORE,,2023-08-21,2024-08-31,Unit rate,,,No,No,,1,PRJ-006,Closed,0.0,-27.2,2024-08-01
+PC-0013,Project contract,C-017,HOT,,2024-03-13,2024-08-31,Unit rate,,,No,No,,1,PRJ-006,Closed,0.0,-27.2,2024-08-01
+PC-0014,Project contract,C-009,COMM,,2024-03-23,2024-09-30,Cost-reimbursable,,,No,No,,1,PRJ-006,Closed,0.0,-26.2,2024-09-01
+PC-0015,Project contract,C-017,HOT,,2023-11-25,2024-05-31,Unit rate,,,No,No,,1,PRJ-007,Closed,0.0,-30.2,2024-05-01
+PC-0016,Project contract,C-008,CORE,,2023-11-04,2024-05-31,Unit rate,,,No,No,,1,PRJ-007,Closed,0.0,-30.2,2024-05-01
+PC-0017,Project contract,C-003,MAJ,,2023-11-09,2025-06-30,Lump sum,,,Yes,No,,1,PRJ-008,Closed,0.0,-17.2,2025-06-01
+PC-0018,Project contract,C-013,HDD,,2023-10-27,2024-09-30,Lump sum,,,Yes,No,,1,PRJ-008,Closed,0.0,-26.2,2024-09-01
+PC-0019,Project contract,C-021,ELEC,,2024-03-15,2025-07-31,Unit rate,,,No,No,,1,PRJ-008,Closed,0.0,-16.2,2025-07-01
+PC-0020,Project contract,C-009,CORE,,2024-01-15,2025-07-31,Cost-reimbursable,,,No,No,,1,PRJ-008,Closed,0.0,-16.2,2025-07-01
+PC-0021,Project contract,C-027,COMM,,2025-02-27,2025-08-31,Lump sum,,,No,No,,1,PRJ-008,Closed,0.0,-15.2,2025-08-01
+PC-0022,Project contract,C-017,HOT,,2024-03-17,2024-10-31,Unit rate,,,No,No,,1,PRJ-009,Closed,0.0,-25.2,2024-10-01
+PC-0023,Project contract,C-050,CORE,,2024-07-01,2025-03-31,Lump sum,,,No,No,,1,PRJ-010,Closed,0.0,-20.2,2025-03-01
+PC-0024,Project contract,C-011,CORE,,2024-09-12,2025-10-31,Lump sum,,,No,No,,1,PRJ-011,Closed,0.0,-13.2,2025-10-01
+PC-0025,Project contract,C-010,CORE,,2024-12-16,2025-11-30,Unit rate,,,No,No,,1,PRJ-012,Closed,0.0,-12.2,2025-11-01
+PC-0026,Project contract,C-021,ELEC,,2024-11-13,2025-11-30,Unit rate,,,No,No,,1,PRJ-012,Closed,0.0,-12.2,2025-11-01
+PC-0027,Project contract,C-027,COMM,,2025-07-15,2025-12-31,Lump sum,,,No,No,,1,PRJ-012,Closed,911250.0,-11.2,2025-12-01
+PC-0028,Project contract,C-050,CORE,,2025-01-03,2026-06-30,Lump sum,,,No,No,,1,PRJ-013,Closed,24604500.0,-5.3,2026-06-01
+PC-0029,Project contract,C-004,MAJ,,2025-03-03,2026-04-30,Lump sum,,,Yes,No,,1,PRJ-014,Closed,124179500.0,-7.3,2026-04-01
+PC-0030,Project contract,C-016,HDD,,2025-03-01,2026-01-31,Cost-reimbursable,,,Yes,No,,1,PRJ-014,Closed,6911000.0,-10.2,2026-01-01
+PC-0031,Project contract,C-024,ELEC,,2025-07-27,2026-05-31,Unit rate,,,No,No,,1,PRJ-014,Closed,33942000.0,-6.2,2026-05-01
+PC-0032,Project contract,C-009,CORE,,2025-05-01,2026-05-31,Lump sum,,,No,No,,1,PRJ-014,Closed,20686800.0,-6.2,2026-05-01
+PC-0033,Project contract,C-008,CORE,,2025-06-09,2026-08-31,Unit rate,,,No,No,,1,PRJ-015,Closed,45499909.0,-3.2,2026-08-01
+PC-0034,Project contract,C-008,ELEC,,2025-07-18,2026-08-31,Unit rate,,,No,No,,1,PRJ-015,Closed,18085909.0,-3.2,2026-08-01
+PC-0035,Project contract,C-007,CORE,,2025-09-17,2026-07-31,Cost-reimbursable,,,No,No,,1,PRJ-016,Closed,95615000.0,-4.2,2026-07-01
+PC-0036,Project contract,C-024,ELEC,,2025-09-22,2026-07-31,Cost-reimbursable,,,No,No,,1,PRJ-016,Closed,42768000.0,-4.2,2026-07-01
+PC-0037,Project contract,C-002,MAJ,,2025-10-14,2026-12-31,Cost-reimbursable,,,Yes,No,,1,PRJ-017,Active,153990900.0,0.8,2026-12-01
+PC-0038,Project contract,C-015,HDD,,2025-11-20,2026-09-30,Lump sum,,,Yes,No,,1,PRJ-017,Closed,20034000.0,-2.2,2026-09-01
+PC-0039,Project contract,C-023,ELEC,,2026-03-25,2027-01-31,Unit rate,,,No,No,,1,PRJ-017,Active,28381429.0,1.8,2027-01-01
+PC-0040,Project contract,C-011,CORE,,2025-12-23,2027-01-31,Lump sum,,,No,No,,1,PRJ-017,Active,22104800.0,1.8,2027-01-01
+PC-0041,Project contract,C-050,CORE,,2026-06-15,2027-09-30,Unit rate,,,No,No,,1,PRJ-019,Active,14019667.0,9.8,2027-09-01
+PC-0042,Project contract,C-022,ELEC,,2026-07-24,2027-09-30,Cost-reimbursable,,,No,No,,1,PRJ-019,Active,6480167.0,9.8,2027-09-01

@@ -1,0 +1,8 @@
+RegionID,RegionName,Country,WageIndicatorID,SortOrder
+AB,Alberta,Canada,REG-AB,1
+SK,Saskatchewan,Canada,REG-SK,2
+MB,Manitoba,Canada,REG-MB,3
+ON,Ontario,Canada,REG-ON,4
+BC,British Columbia,Canada,REG-BC,5
+GL,US Great Lakes,United States,REG-US,6
+GC,US Gulf Coast,United States,REG-US,7

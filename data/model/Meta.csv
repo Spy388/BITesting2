@@ -1,0 +1,10 @@
+Key,Value
+AsOfDate,2026-12-07
+AsOfLabel,7 Dec 2026
+GeneratedAtUTC,2026-12-08 00:58
+Seed,20261207
+Disclaimer,"Demo with made-up internal data. Contractors, projects, contracts, spend, capacity and performance are invented. Market indices are real public data (Statistics Canada, US BLS, Bank of Canada)."
+Market data,Wage indexes (Statistics Canada) to Jun 2026 (6-month lag); US producer prices (BLS) to Oct 2026 (2-month lag); Diesel (Statistics Canada) to Oct 2026 (2-month lag); USD/CAD (Bank of Canada) to Dec 2026.
+Refreshed: Statistics Canada,2026-12-07T23:12:55Z
+Refreshed: US Bureau of Labor Statistics,2026-12-07T23:12:55Z
+Refreshed: Bank of Canada,2026-12-07T23:12:55Z

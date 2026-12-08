@@ -1,0 +1,5 @@
+Band,BandOrder,LowerBound,UpperBound,Color,Range
+Critical,4,70.0,100.0,#C8102E,70–100
+High,3,55.0,70.0,#FF6900,55–70
+Medium,2,40.0,55.0,#FFB81C,40–55
+Low,1,0.0,40.0,#6CC24A,0–40
