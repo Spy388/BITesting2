@@ -23,6 +23,10 @@ THEME_SCHEMA = ("https://raw.githubusercontent.com/microsoft/powerbi-desktop-sam
                 "Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json")
 VERSION_AT_IMPORT = {"visual": "2.15.0", "report": "3.4.0", "page": "2.3.1"}  # as written by Desktop 2.160
 BASE_THEME = "Fluent2-CY26SU11"
+# Font stacks as Power BI's format pane writes them; a bare "DIN" is not a font the browser knows (it falls back
+# to a serif face). Theme text classes take the display names instead ("Segoe UI", "DIN").
+FONT_SEGOE_UI = "'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif"
+FONT_DIN = "wf_standard-font, helvetica, arial, sans-serif"
 REPORT_SETTINGS = {"useStylableVisualContainerHeader": True, "exportDataMode": "AllowSummarized",
                    "defaultDrillFilterOtherVisuals": True, "allowChangeFilterTypes": True,
                    "useEnhancedTooltips": True, "useDefaultAggregateDisplayName": True}
@@ -266,8 +270,8 @@ def visual(name: str, visual_type: str, pos: tuple, *, q: dict | None = None, ob
 
 
 def text_run(value: str, size: float = 10, color_hex: str = "#000000", bold: bool = False, italic: bool = False,
-             url: str | None = None) -> dict:
-    style = {"fontFamily": "Arial", "fontSize": f"{size:g}pt", "color": color_hex}
+             url: str | None = None, font: str = FONT_SEGOE_UI) -> dict:
+    style = {"fontFamily": font, "fontSize": f"{size:g}pt", "color": color_hex}
     if bold:
         style["fontWeight"] = "bold"
     if italic:

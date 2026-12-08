@@ -60,7 +60,7 @@ def test_every_field_exists_in_the_model(project, data_dir):
 def test_pages_and_visuals_fit(project):
     pages = visuals(project)
     order = json.loads((project / "Demo.Report" / "definition" / "pages" / "pages.json").read_text())["pageOrder"]
-    assert order == sorted(pages) and len(order) == 8
+    assert order == sorted(pages) and len(order) == len(report.PAGE_BUILDERS) == 9
     for page, vs in pages.items():
         boxes = [(v["name"], v["position"]) for v in vs]
         for name, p in boxes:
@@ -71,6 +71,27 @@ def test_pages_and_visuals_fit(project):
                 apart = (p["x"] + p["width"] <= q["x"] or q["x"] + q["width"] <= p["x"]
                          or p["y"] + p["height"] <= q["y"] or q["y"] + q["height"] <= p["y"])
                 assert apart, f"{page}: {a} overlaps {b}"
+
+
+def test_table_columns_fit_their_box(project):
+    """Every table column has a width and together they fit the box, so no table scrolls sideways."""
+    for page, vs in visuals(project).items():
+        for v in vs:
+            if v["visual"]["visualType"] != "tableEx":
+                continue
+            refs = [p["queryRef"] for p in v["visual"]["query"]["queryState"]["Values"]["projections"]]
+            widths = {e["selector"]["metadata"]: float(e["properties"]["value"]["expr"]["Literal"]["Value"][:-1])
+                      for e in v["visual"]["objects"]["columnWidth"]}     # "136D" -> 136
+            assert sorted(widths) == sorted(refs), f"{page}/{v['name']}"
+            assert sum(widths.values()) <= v["position"]["width"] - report.TABLE_CHROME, f"{page}/{v['name']}"
+
+
+def test_long_values_fit_their_columns():
+    assert report.Fit("Commissioning").px("Sub-category") >= 82 + 15      # Power BI pads cells by 15 px
+    assert report.header_px("Engineering complete") == report.header_px("Engineering")    # wraps onto two lines
+    with pytest.raises(ValueError):
+        report.column_widths("t", 200, [({"a": 1}, "Name"), ({"b": 1}, "Date")],
+                             [({"a": 1}, report.Rest("A long name that cannot fit")), ({"b": 1}, report.DATE_FIT)])
 
 
 def test_formatting_selectors_match_the_query(project):

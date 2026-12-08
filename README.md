@@ -59,12 +59,13 @@ The `powerbi/` folder is generated and not committed: it holds this machine's da
 | Deep Dive | One sub-category: score build-up, plain-language explanation, cost drivers, crew demand vs capacity, actions |
 | Capital Projects | Open scopes by float, long-lead orders coming due, sourcing events and bid turnout |
 | Tanks | Crew load and outage workload by service line, contractor share of spend, tank MSAs |
-| Digs | Crew load by region and month, digs by status, dig contractor performance |
+| Digs | Crew load by region and month, digs by region and by status, dig contractor performance |
 | Contractors | Scorecard (on-time, NCRs, TRIF, change orders), on-time vs quality, concentration, expiring contracts |
-| Actions | Every action with owner, priority, due date, evidence and value |
-| Sources & Method | How the scores and actions work, the public indices and how current they are |
+| Actions | Every action with owner, priority, status, due date and value; select one to see why it was raised |
+| Market Data | The public indices since 2019, their 12-month change, source, publication lag and link |
+| Method | How the scores and actions work, the risk dimensions, the action rules and how current the data is |
 
-Every page is tagged "DEMO · made-up data".
+Every page is tagged "DEMO · made-up data". All but Deep Dive and Method have a filter panel on the left and a **Clear all slicers** button (in Desktop, Ctrl+click it).
 
 ## Public data used
 

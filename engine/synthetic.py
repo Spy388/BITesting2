@@ -180,7 +180,7 @@ class Generator:
                 union = rng.choice(["Union", "Non-union", "Mixed"], p=[0.5, 0.3, 0.2])
                 health = rng.choice(["A", "B", "C"], p=[0.55, 0.35, 0.10])
                 rows.append({
-                    "ContractorID": cid, "ContractorName": name, "Archetype": key, "SizeTier": size,
+                    "ContractorID": cid, "ContractorName": name, "ShortName": stem, "Archetype": key, "SizeTier": size,
                     "HQRegionID": hq, "Country": "United States" if hq in ("GL", "GC") else "Canada",
                     "UnionStatus": union, "FinancialHealth": health,
                     "ServiceRegions": ", ".join(sorted(regions, key=config.REGION_IDS.index)),
@@ -596,7 +596,8 @@ class Generator:
     # ----------------------------------------------------------------- tanks
     def tanks(self) -> None:
         rng = self.rng
-        terminals = pd.DataFrame(names.TERMINALS, columns=["TerminalID", "TerminalName", "RegionID", "Tanks"])
+        terminals = pd.DataFrame(names.TERMINALS, columns=["TerminalID", "TerminalName", "RegionID", "Tanks",
+                                                           "Latitude", "Longitude"])
         self.t["DimTerminal"] = terminals
         line_cost = {"Cleaning": (180e3, 420e3), "Maintenance": (120e3, 300e3),
                      "Mechanical Repair": (350e3, 1.8e6), "Coatings": (300e3, 1.3e6)}

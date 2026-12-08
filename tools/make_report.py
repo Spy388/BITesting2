@@ -20,7 +20,7 @@ from pathlib import Path
 
 from tools.model import build_model
 from tools.pbir import BASE_THEME, PBIP_SCHEMA, write_json
-from tools.report import write_report
+from tools.report import check_layout, write_report
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "model"
@@ -91,6 +91,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  ... and {len(changes) - 20} more", file=sys.stderr)
         print("Keep a copy of anything you want, then run again with --force to overwrite.", file=sys.stderr)
         return 1
+    try:
+        check_layout()
+    except ValueError as e:
+        print(f"Layout problem, nothing written: {e}", file=sys.stderr)
+        return 2
 
     clear_project(out, name)
     problems = build_model(out / f"{name}.SemanticModel", data, str(data) + "\\", name)

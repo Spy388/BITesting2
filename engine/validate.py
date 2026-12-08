@@ -53,6 +53,8 @@ FOREIGN_KEYS = [
     ("FactCategorySummary", "TopContractorID", "DimContractor", "ContractorID"),
     ("FactAction", "CategoryID", "DimCategory", "CategoryID"),
     ("FactAction", "Dimension", "DimDimension", "Dimension"),
+    ("FactAction", "Rule", "DimRule", "Rule"),
+    ("DimRule", "Dimension", "DimDimension", "Dimension"),
     ("FactExplanation", "CategoryID", "DimCategory", "CategoryID"),
     # Further keys the Power BI model joins on (tools/model.py).
     ("FactSpend", "ServiceLine", "DimServiceLine", "ServiceLine"),
@@ -80,7 +82,7 @@ FOREIGN_KEYS = [
 UNIQUE_KEYS = {
     "DimCategory": ["CategoryID"], "DimRegion": ["RegionID"], "DimMonth": ["Month"], "DimIndicator": ["IndicatorID"],
     "DimContractor": ["ContractorID"], "DimProject": ["ProjectID"], "DimTerminal": ["TerminalID"],
-    "DimDimension": ["Dimension"], "DimBand": ["Band"], "DimServiceLine": ["ServiceLine"],
+    "DimDimension": ["Dimension"], "DimBand": ["Band"], "DimServiceLine": ["ServiceLine"], "DimRule": ["Rule"],
     "FactScope": ["ScopeID"], "FactContract": ["ContractID"],
     "FactLongLead": ["ItemID"], "FactSourcing": ["EventID"], "FactAction": ["ActionID"],
     "FactRiskScore": ["SnapshotMonth", "CategoryID"],

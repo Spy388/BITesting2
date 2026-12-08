@@ -37,6 +37,7 @@
  "DimContractor": {
   "ContractorID": "string",
   "ContractorName": "string",
+  "ShortName": "string",
   "Archetype": "string",
   "SizeTier": "string",
   "HQRegionID": "string",
@@ -59,6 +60,7 @@
   "IndicatorName": "string",
   "ShortName": "string",
   "Source": "string",
+  "SourceShort": "string",
   "SeriesID": "string",
   "Driver": "string",
   "Unit": "string",
@@ -104,6 +106,15 @@
   "RegionName": "string",
   "Country": "string",
   "WageIndicatorID": "string",
+  "SortOrder": "int64",
+  "Latitude": "double",
+  "Longitude": "double"
+ },
+ "DimRule": {
+  "Rule": "string",
+  "RuleName": "string",
+  "Dimension": "string",
+  "Trigger": "string",
   "SortOrder": "int64"
  },
  "DimServiceLine": {
@@ -114,7 +125,9 @@
   "TerminalID": "string",
   "TerminalName": "string",
   "RegionID": "string",
-  "Tanks": "int64"
+  "Tanks": "int64",
+  "Latitude": "double",
+  "Longitude": "double"
  },
  "FactAction": {
   "ActionID": "string",

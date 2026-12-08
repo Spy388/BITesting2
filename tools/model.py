@@ -112,9 +112,12 @@ TABLES: dict[str, TableSpec] = {
               "CapacityPool": "How crew capacity is pooled when checking load: nationally, by region or by "
                               "tank service line."}),
     "DimContractor": TableSpec("Made-up contractors.", show={"ContractorID"},
-                               hide={"HQRegionID", "PrimaryCategoryID", "CategoryIDs"}),
-    "DimRegion": TableSpec("Regions.", sort_by={"RegionName": "SortOrder"}, hide={"SortOrder", "WageIndicatorID"},
-                           show={"RegionID"}),
+                               hide={"HQRegionID", "PrimaryCategoryID", "CategoryIDs"},
+                               desc={"ShortName": "First word of the name, unique: for chart legends."}),
+    "DimRegion": TableSpec("Regions, with a generic map point inside each.", sort_by={"RegionName": "SortOrder"},
+                           hide={"SortOrder", "WageIndicatorID"}, show={"RegionID"},
+                           fmt={"Latitude": "0.00", "Longitude": "0.00"},
+                           category={"Latitude": "Latitude", "Longitude": "Longitude"}),
     "DimMonth": TableSpec(
         "Months, with their position relative to the as-of date (MonthsFromAsOf 0 = current month).",
         sort_by={"MonthName": "MonthNumber", "MonthLabel": "YearMonth", "MonthShort": "YearMonth"},
@@ -124,12 +127,17 @@ TABLES: dict[str, TableSpec] = {
         "Public market indicators (real data) and their latest 12-month change.",
         sort_by={"IndicatorName": "SortOrder", "ShortName": "SortOrder"}, hide={"SortOrder", "HasData"},
         show={"IndicatorID"}, category={"URL": "WebUrl"},
-        desc={"AvgChangePct": "Average of the latest 12 published months vs the 12 before, in percent.",
+        desc={"SourceShort": "Source, with a shorter label where the agency name is long: for filter lists.",
+              "AvgChangePct": "Average of the latest 12 published months vs the 12 before, in percent.",
               "LagMonths": "Months between the latest published value and the as-of date."}),
     "DimDimension": TableSpec("The five risk dimensions and their weights.", sort_by={"Dimension": "DimensionOrder"},
                               hide={"DimensionOrder"}),
     "DimBand": TableSpec("Risk bands.", sort_by={"Band": "BandOrder"}, hide={"BandOrder"}),
-    "DimTerminal": TableSpec("Made-up tank terminals.", show={"TerminalID"}, hide={"RegionID"}),
+    "DimTerminal": TableSpec("Made-up tank terminals at made-up map points.", show={"TerminalID"}, hide={"RegionID"},
+                             fmt={"Latitude": "0.00", "Longitude": "0.00"},
+                             category={"Latitude": "Latitude", "Longitude": "Longitude"}),
+    "DimRule": TableSpec("The rules that raise actions: one row per action type.", sort_by={"RuleName": "SortOrder"},
+                         hide={"SortOrder"}),
     "DimServiceLine": TableSpec("Tank service lines (the capacity pools for Tanks).",
                                 sort_by={"ServiceLine": "SortOrder"}, hide={"SortOrder"}, show={"ServiceLine"}),
     "BridgeContractorCategory": TableSpec("Which contractors are qualified for which sub-category, region and "
@@ -158,7 +166,7 @@ TABLES: dict[str, TableSpec] = {
                                      hide={"TopContractorID"}),
     "FactAction": TableSpec("Procurement actions raised by the rules, with owner, due date and status.",
                             sort_by={"Priority": "PriorityOrder", "Status": "StatusOrder"},
-                            hide={"PriorityOrder", "StatusOrder", "Dimension", "DueMonth"}),
+                            hide={"PriorityOrder", "StatusOrder", "Dimension", "DueMonth", "Rule"}),
     "FactExplanation": TableSpec("Plain-language explanation of each sub-category's score, with evidence IDs.",
                                  sort_by={"Section": "SortOrder"}, hide={"SortOrder"}),
     "Meta": TableSpec("Build information: as-of date, disclaimer and data notes.", hidden=True),
@@ -210,6 +218,7 @@ RELATIONSHIPS = [  # (many side table, column, one side table, column)
     ("FactCategorySummary", "CategoryID", "DimCategory", "CategoryID"),
     ("FactAction", "CategoryID", "DimCategory", "CategoryID"),
     ("FactAction", "Dimension", "DimDimension", "Dimension"),
+    ("FactAction", "Rule", "DimRule", "Rule"),
     ("FactExplanation", "CategoryID", "DimCategory", "CategoryID"),
     ("BridgeContractorCategory", "CategoryID", "DimCategory", "CategoryID"),
     ("BridgeContractorCategory", "ContractorID", "DimContractor", "ContractorID"),
@@ -448,6 +457,14 @@ MEASURE_LIST: list[Measure] = [
             "Indicator value rebased to its 2019 average = 100."),
     Measure("Market", "Indicator YoY", "AVERAGE ( FactIndicator[YoYPct] ) / 100", SIGNED_PCT,
             "Change vs the same month a year earlier."),
+    Measure("Market", "Indicators Tracked",
+            "CALCULATE ( COUNTROWS ( DimIndicator ), DimIndicator[HasData] = TRUE () ) + 0", "0",
+            "Public indicators with published data."),
+    Measure("Market", "Indicators Rising 5%",
+            "CALCULATE ( COUNTROWS ( DimIndicator ), DimIndicator[AvgChangePct] >= 5 ) + 0", "0",
+            "Indicators up 5% or more: latest 12 published months vs the 12 before."),
+    Measure("Market", "Latest Indicator Month", 'FORMAT ( MAX ( DimIndicator[LatestMonth] ), "mmm yyyy" )', "",
+            "Most recent month of published data among the selected indicators."),
     # ---------------------------------------------------------------- spend and demand
     Measure("Spend", "Spend", "SUM ( FactSpend[SpendCAD] )", MONEY_FMT, "Actual spend (made up)."),
     Measure("Spend", "Spend L12M", f"CALCULATE ( [Spend], {L12M} )", MONEY_FMT,
@@ -627,29 +644,36 @@ MEASURE_LIST: list[Measure] = [
             "Red below 40%, orange below 55%, yellow below 70%."),
     # ---------------------------------------------------------------- actions
     Measure("Actions", "Actions", "COUNTROWS ( FactAction ) + 0", "0", "Actions raised."),
-    Measure("Actions", "Open Actions", 'CALCULATE ( COUNTROWS ( FactAction ), FactAction[Status] = "Open" ) + 0',
-            "0", "Actions raised at the latest review and not started."),
+    # KEEPFILTERS throughout: the Status and Priority slicers must still narrow these (Active = 0 when only "Done"
+    # is ticked), not be replaced by the measure's own condition
+    Measure("Actions", "Open Actions",
+            'CALCULATE ( COUNTROWS ( FactAction ), KEEPFILTERS ( FactAction[Status] = "Open" ) ) + 0', "0",
+            "Actions raised at the latest review and not started."),
     Measure("Actions", "In Progress Actions",
-            'CALCULATE ( COUNTROWS ( FactAction ), FactAction[Status] = "In progress" ) + 0', "0",
+            'CALCULATE ( COUNTROWS ( FactAction ), KEEPFILTERS ( FactAction[Status] = "In progress" ) ) + 0', "0",
             "Actions raised at an earlier review and still needed."),
-    Measure("Actions", "Done Actions", 'CALCULATE ( COUNTROWS ( FactAction ), FactAction[Status] = "Done" ) + 0',
-            "0", "Actions whose trigger has cleared."),
+    Measure("Actions", "Done Actions",
+            'CALCULATE ( COUNTROWS ( FactAction ), KEEPFILTERS ( FactAction[Status] = "Done" ) ) + 0', "0",
+            "Actions whose trigger has cleared."),
     Measure("Actions", "Active Actions",
-            'CALCULATE ( COUNTROWS ( FactAction ), FactAction[Status] <> "Done" ) + 0', "0",
+            'CALCULATE ( COUNTROWS ( FactAction ), KEEPFILTERS ( FactAction[Status] <> "Done" ) ) + 0', "0",
             "Open and in-progress actions."),
     Measure("Actions", "Overdue Actions",
-            "CALCULATE ( COUNTROWS ( FactAction ), FactAction[IsOverdue] = TRUE () ) + 0", "0",
+            "CALCULATE ( COUNTROWS ( FactAction ), KEEPFILTERS ( FactAction[IsOverdue] = TRUE () ) ) + 0", "0",
             "Active actions past their due date."),
     Measure("Actions", "High Priority Active", """
         CALCULATE (
             COUNTROWS ( FactAction ),
-            FactAction[Status] <> "Done",
-            FactAction[Priority] = "High"
+            KEEPFILTERS ( FactAction[Status] <> "Done" ),
+            KEEPFILTERS ( FactAction[Priority] = "High" )
         ) + 0""", "0", "Open and in-progress actions with high priority."),
     Measure("Actions", "Value at Stake",
-            'CALCULATE ( SUM ( FactAction[ValueAtStakeCAD] ), FactAction[Status] <> "Done" )', MONEY_FMT,
-            "Spend covered by open and in-progress actions."),
-    Measure("Actions", "Value Protected", "SUM ( FactAction[EstValueProtectedCAD] )", MONEY_FMT,
+            'CALCULATE ( SUM ( FactAction[ValueAtStakeCAD] ), KEEPFILTERS ( FactAction[Status] <> "Done" ) )',
+            MONEY_FMT, "Spend covered by open and in-progress actions."),
+    # not "+ 0" in the measure above: a table of actions by sub-category would then list every pairing
+    Measure("Actions", "Value at Stake Card", "[Value at Stake] + 0", MONEY_FMT,
+            "Value at Stake, 0 rather than blank when no active action is selected: for KPI cards."),
+    Measure("Actions", "Value Protected", "SUM ( FactAction[EstValueProtectedCAD] ) + 0", MONEY_FMT,
             "Estimated cost avoided by completed actions: value x cost pressure when raised."),
     Measure("Actions", "Priority Color", f"""
         SWITCH ( SELECTEDVALUE ( FactAction[Priority] ), "High", "{RED}", "Medium", "{DARK_GREY}" )""", "",
@@ -663,6 +687,12 @@ MEASURE_LIST: list[Measure] = [
         )""", "", "Text colour of the action status."),
     Measure("Actions", "Due Color", f"""
         IF ( SELECTEDVALUE ( FactAction[IsOverdue] ) = TRUE (), "{RED}" )""", "", "Red when overdue."),
+    Measure("Actions", "Action Detail", """
+        IF (
+            HASONEVALUE ( FactAction[ActionID] ),
+            SELECTEDVALUE ( FactAction[ActionID] ) & ": " & SELECTEDVALUE ( FactAction[Detail] ),
+            "Select an action in the table to see why it was raised and what to do next."
+        )""", "", "Why the selected action was raised; a prompt when none or several are selected."),
     # ---------------------------------------------------------------- tanks
     Measure("Tanks", "Tank Outages", "DISTINCTCOUNT ( FactTankOutage[OutageID] ) + 0", "0", "Tank outages."),
     Measure("Tanks", "Outage Scope Lines", "COUNTROWS ( FactTankOutage ) + 0", "0",
@@ -686,7 +716,9 @@ MEASURE_LIST: list[Measure] = [
     Measure("Digs", "Uncommitted Digs Next 12M", """
         CALCULATE ( [Digs], DimMonth[IsNext12Months] = TRUE (), FactDig[Committed] = "No" )""", COUNT,
             "Digs in the next 12 months not yet assigned to a contract."),
-    Measure("Digs", "Deferred Digs", 'CALCULATE ( [Digs], FactDig[Status] = "Deferred" )', COUNT, "Deferred digs."),
+    # KEEPFILTERS: with "Completed" ticked in the status slicer this is 0, not every deferred dig
+    Measure("Digs", "Deferred Digs", 'CALCULATE ( [Digs], KEEPFILTERS ( FactDig[Status] = "Deferred" ) )', COUNT,
+            "Deferred digs."),
     # ---------------------------------------------------------------- labels
     Measure("Labels", "As Of", '"Data as of " & LOOKUPVALUE ( Meta[Value], Meta[Key], "AsOfLabel" )', "",
             "As-of date of the build."),
@@ -710,6 +742,22 @@ MEASURE_LIST: list[Measure] = [
             'CALCULATE ( SELECTEDVALUE ( FactExplanation[Text] ), FactExplanation[Section] = "Next step" )', "",
             "Recommended next step for the selected sub-category."),
 ]
+
+
+def text_color(background: str) -> str:
+    """The text colour measure that goes with a cell background measure: "Load Color" -> "Load Text Color"."""
+    return background.removesuffix(" Color") + " Text Color"
+
+
+# Text over a coloured cell: white on red, where dark text is hard to read (2.6:1 against 5.9:1 for white); blank,
+# which keeps the table's dark text, on the lighter colours. One for each colour the report uses as a cell background.
+CELL_BACKGROUNDS = ("Risk Color", "Market Color", "Schedule Color", "Supply Chain Color", "Quality Color",
+                    "Engineering Color", "Load Color", "On-Time Color", "NCR Color", "Performance Color",
+                    "Expiry Color", "Slack Color", "Order Flag Color", "Turnout Color", "Indicator Color")
+_FOLDER = {x.name: x.folder for x in MEASURE_LIST}
+MEASURE_LIST += [Measure(_FOLDER[bg], text_color(bg), f'IF ( [{bg}] = "{RED}", "#FFFFFF" )', "",
+                         f"White text on a red cell coloured by {bg}; blank (the table's own text colour) otherwise.")
+                 for bg in CELL_BACKGROUNDS]
 
 
 # ============================================================================= writer

@@ -1,0 +1,11 @@
+Rule,RuleName,Dimension,Trigger,SortOrder
+CAPACITY,Capacity,Supply Chain,Crew demand in the busiest three months reaches 100% of the crews qualified contractors can offer.,1
+LATE_AWARD,Late award,Schedule,An open scope has under 2 weeks of float left to source and mobilize before it is needed on site.,2
+LONG_LEAD,Long-lead order,Schedule,"An equipment order is due within 8 weeks, or is overdue.",3
+MSA_RENEWAL,Contract renewal,Supply Chain,A main contract expires within 9 months.,4
+ALTERNATE,Alternate contractor,Supply Chain,"One contractor holds 60% or more of the last 12 months' spend, or 3 or fewer are qualified.",5
+SRM_REVIEW,Performance review,Quality,"A contractor's on-time delivery is below 85% or fell more than 6 points in a year, or it has more than 1.5 NCRs per $1M of work.",6
+MARKET_ENGAGE,Market sounding,Supply Chain,Bid turnout is below 55% over 3 or more sourcing events in 18 months.,7
+THIN_BID,Thin bid,Supply Chain,A live sourcing event has 2 bids or fewer from 3 or more invited contractors.,8
+PRICE_LOCK,Price lock,Market,Cost pressure is 5% or more and adds $4M or more to uncommitted 24-month spend.,9
+DESIGN_GAP,Design gap,Engineering,A scope needed within 12 months is under 60% engineered and its sourcing starts within 6 months.,10

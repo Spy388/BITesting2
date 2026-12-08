@@ -69,16 +69,18 @@ class Region:
     country: str
     wage_indicator: str
     sort: int
+    lat: float          # a generic point inside the region, for map bubbles (not an asset location)
+    lon: float
 
 
 REGIONS = [
-    Region("AB", "Alberta", "Canada", "REG-AB", 1),
-    Region("SK", "Saskatchewan", "Canada", "REG-SK", 2),
-    Region("MB", "Manitoba", "Canada", "REG-MB", 3),
-    Region("ON", "Ontario", "Canada", "REG-ON", 4),
-    Region("BC", "British Columbia", "Canada", "REG-BC", 5),
-    Region("GL", "US Great Lakes", "United States", "REG-US", 6),
-    Region("GC", "US Gulf Coast", "United States", "REG-US", 7),
+    Region("AB", "Alberta", "Canada", "REG-AB", 1, 53.2, -113.0),
+    Region("SK", "Saskatchewan", "Canada", "REG-SK", 2, 51.2, -105.8),
+    Region("MB", "Manitoba", "Canada", "REG-MB", 3, 50.2, -98.6),
+    Region("ON", "Ontario", "Canada", "REG-ON", 4, 44.2, -80.2),
+    Region("BC", "British Columbia", "Canada", "REG-BC", 5, 51.6, -121.2),
+    Region("GL", "US Great Lakes", "United States", "REG-US", 6, 44.6, -89.6),
+    Region("GC", "US Gulf Coast", "United States", "REG-US", 7, 30.6, -94.6),
 ]
 REGION_IDS = [r.id for r in REGIONS]
 
@@ -90,6 +92,8 @@ STATCAN_WAGES = 18100140   # Construction union wage rate index, monthly
 STATCAN_FUEL = 18100001    # Monthly average retail prices for gasoline and fuel oil
 WAGE_TYPE = "Construction union wage rate indexes including selected pay supplements"
 DIESEL = "Diesel fuel at self service filling stations"
+# Shorter labels where the full agency name does not fit (the report's filter panel)
+SOURCE_SHORT = {"US Bureau of Labor Statistics": "US Labor Statistics"}
 
 
 @dataclass(frozen=True)

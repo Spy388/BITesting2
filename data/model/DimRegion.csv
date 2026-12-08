@@ -1,8 +1,8 @@
-RegionID,RegionName,Country,WageIndicatorID,SortOrder
-AB,Alberta,Canada,REG-AB,1
-SK,Saskatchewan,Canada,REG-SK,2
-MB,Manitoba,Canada,REG-MB,3
-ON,Ontario,Canada,REG-ON,4
-BC,British Columbia,Canada,REG-BC,5
-GL,US Great Lakes,United States,REG-US,6
-GC,US Gulf Coast,United States,REG-US,7
+RegionID,RegionName,Country,WageIndicatorID,SortOrder,Latitude,Longitude
+AB,Alberta,Canada,REG-AB,1,53.2,-113.0
+SK,Saskatchewan,Canada,REG-SK,2,51.2,-105.8
+MB,Manitoba,Canada,REG-MB,3,50.2,-98.6
+ON,Ontario,Canada,REG-ON,4,44.2,-80.2
+BC,British Columbia,Canada,REG-BC,5,51.6,-121.2
+GL,US Great Lakes,United States,REG-US,6,44.6,-89.6
+GC,US Gulf Coast,United States,REG-US,7,30.6,-94.6

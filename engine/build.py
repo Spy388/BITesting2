@@ -46,7 +46,14 @@ def dim_category() -> pd.DataFrame:
 
 def dim_region() -> pd.DataFrame:
     return pd.DataFrame([{"RegionID": r.id, "RegionName": r.name, "Country": r.country,
-                          "WageIndicatorID": r.wage_indicator, "SortOrder": r.sort} for r in config.REGIONS])
+                          "WageIndicatorID": r.wage_indicator, "SortOrder": r.sort, "Latitude": r.lat,
+                          "Longitude": r.lon} for r in config.REGIONS])
+
+
+def dim_rule() -> pd.DataFrame:
+    """The action rules: what raises each type of action."""
+    return pd.DataFrame([{"Rule": r.code, "RuleName": r.name, "Dimension": r.dimension, "Trigger": r.trigger,
+                          "SortOrder": i} for i, r in enumerate(actions.RULES, start=1)])
 
 
 def dim_month(start: pd.Timestamp, end: pd.Timestamp, as_of_month: pd.Timestamp) -> pd.DataFrame:
@@ -70,7 +77,8 @@ def dim_indicator(monthly: pd.DataFrame, stats: pd.DataFrame, lags: dict, log: d
         s = st.loc[ind.id] if ind.id in st.index else None
         rows.append({
             "IndicatorID": ind.id, "IndicatorName": ind.name, "ShortName": ind.short, "Source": ind.source,
-            "SeriesID": ind.series, "Driver": ind.driver, "Unit": ind.unit, "URL": ind.url, "Note": ind.note,
+            "SourceShort": config.SOURCE_SHORT.get(ind.source, ind.source), "SeriesID": ind.series,
+            "Driver": ind.driver, "Unit": ind.unit, "URL": ind.url, "Note": ind.note,
             "LatestMonth": s.LatestMonth if s is not None else pd.NaT,
             "LatestValue": s.LatestValue if s is not None else np.nan,
             "PointChangePct": round(s.PointChangePct, 2) if s is not None and pd.notna(s.PointChangePct) else np.nan,
@@ -170,6 +178,7 @@ def _finish_tables(tables: dict[str, pd.DataFrame], gen: synthetic.Generator, sc
     tables["DimDimension"] = dim_dimension()
     tables["DimBand"] = dim_band()
     tables["DimServiceLine"] = dim_service_line()
+    tables["DimRule"] = dim_rule()
     tables["Meta"] = pd.DataFrame([
         {"Key": "AsOfDate", "Value": gen.as_of.strftime("%Y-%m-%d")},
         {"Key": "AsOfLabel", "Value": actions.day(gen.as_of)},
@@ -177,7 +186,17 @@ def _finish_tables(tables: dict[str, pd.DataFrame], gen: synthetic.Generator, sc
         {"Key": "Seed", "Value": str(config.SEED)},
         {"Key": "Disclaimer", "Value": DISCLAIMER},
         {"Key": "Market data", "Value": data_note},
-    ] + [{"Key": f"Refreshed: {k}", "Value": v} for k, v in log.items()])
+    ] + [{"Key": f"Refreshed: {config.SOURCE_SHORT.get(k, k)}", "Value": _readable_time(v)} for k, v in log.items()])
+
+
+def _readable_time(stamp: str) -> str:
+    """'2026-12-07T23:12:55Z' -> '7 Dec 2026, 23:12 UTC'; anything that is not a timestamp stays as it is."""
+    try:
+        t = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+    except ValueError:
+        return stamp
+    t = t.replace(tzinfo=timezone.utc) if t.tzinfo is None else t.astimezone(timezone.utc)
+    return f"{t.day} {t:%b %Y, %H:%M} UTC"
 
 
 def build(as_of: date, refresh: bool = False, out_dir: Path = OUT_DIR, quiet: bool = False) -> Pipeline:

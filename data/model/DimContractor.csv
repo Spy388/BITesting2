@@ -1,53 +1,53 @@
-ContractorID,ContractorName,Archetype,SizeTier,HQRegionID,Country,UnionStatus,FinancialHealth,ServiceRegions,PrimaryCategoryID,CategoryIDs
-C-001,Ravenmoor Energy Constructors Inc.,mainline,Large,BC,Canada,Union,B,"SK, BC",MAJ,MAJ
-C-002,Pellandor Energy Constructors Corp.,mainline,Large,AB,Canada,Mixed,A,"AB, SK, ON, GL, GC",MAJ,MAJ
-C-003,Darrowmere Pipeline Constructors Corp.,mainline,Large,AB,Canada,Union,B,"AB, SK, MB, BC",MAJ,MAJ
-C-004,Stonevarr Energy Constructors Ltd.,mainline,Large,ON,Canada,Mixed,B,"MB, ON, BC",MAJ,MAJ
-C-005,Cindermere Mainline Contractors Corp.,mainline,Mid,AB,Canada,Union,B,"AB, MB",MAJ,MAJ
-C-006,Northvane Mainline Contractors Corp.,mainline,Mid,GL,United States,Union,B,"GL, GC",MAJ,"MAJ, CORE"
-C-007,Blackmarr Process Constructors Inc.,facility,Small,MB,Canada,Mixed,B,MB,CORE,"CORE, COMM"
-C-008,Greyhollow Process Constructors Corp.,facility,Small,ON,Canada,Union,A,"AB, ON",CORE,"CORE, ELEC, COMM"
-C-009,Pinevarre Industrial Constructors LP,facility,Mid,AB,Canada,Union,B,"AB, MB",CORE,"CORE, COMM"
-C-010,Torvane Facility Construction Ltd.,facility,Mid,AB,Canada,Union,A,"AB, GL",CORE,"CORE, COMM"
-C-011,Orwyn Facility Construction Ltd.,facility,Mid,GC,United States,Union,B,"ON, GL, GC",CORE,"CORE, COMM"
-C-012,Kestrelmere Trenchless Ltd.,hdd,Mid,ON,Canada,Union,A,"SK, MB, ON",HDD,HDD
-C-013,Arvane Trenchless Ltd.,hdd,Mid,AB,Canada,Mixed,A,"AB, SK, ON, BC",HDD,HDD
-C-014,Marrowdale HDD Services Inc.,hdd,Large,BC,Canada,Non-union,A,"SK, ON, BC, GC",HDD,HDD
-C-015,Ironmere Directional Drilling Corp.,hdd,Mid,AB,Canada,Union,A,"AB, GL, GC",HDD,HDD
-C-016,Duskholm Directional Drilling LP,hdd,Small,MB,Canada,Union,A,"MB, GL",HDD,HDD
-C-017,Kelvarra Line Intervention Ltd.,hottap,Large,SK,Canada,Non-union,C,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
-C-018,Saltmere Line Intervention Corp.,hottap,Mid,AB,Canada,Union,B,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
-C-019,Belmarr Line Intervention Inc.,hottap,Small,AB,Canada,Non-union,B,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
-C-020,Wexmoor Power & Controls LP,electrical,Large,SK,Canada,Union,C,"AB, SK, MB, BC, GC",ELEC,"ELEC, COMM"
-C-021,Redvarra Power & Controls Inc.,electrical,Mid,AB,Canada,Union,B,"AB, GL",ELEC,ELEC
-C-022,Hollowmere Electrical Contractors Ltd.,electrical,Mid,SK,Canada,Union,A,"AB, SK, MB, GL",ELEC,"ELEC, COMM"
-C-023,Halvorne Electrical Contractors LP,electrical,Large,GL,United States,Non-union,A,"ON, BC, GL, GC",ELEC,"ELEC, COMM"
-C-024,Whitlarn Electric Corp.,electrical,Mid,MB,Canada,Non-union,B,"MB, GL",ELEC,ELEC
-C-025,Varrick Electrical Contractors LP,electrical,Mid,AB,Canada,Mixed,B,"AB, SK",ELEC,ELEC
-C-026,Emberlyn Commissioning Services Corp.,commissioning,Mid,GL,United States,Union,B,"MB, ON, GL, GC",COMM,COMM
-C-027,Elkhaven Startup Services Corp.,commissioning,Small,SK,Canada,Union,B,"AB, SK",COMM,COMM
-C-028,Rimewood Excavating LP,integrity,Large,AB,Canada,Union,A,"AB, MB, BC, GC",IDIG,"PMS, CDIG, IDIG"
-C-029,Jessamyr Integrity Services Ltd.,integrity,Mid,GL,United States,Union,A,"ON, GL",IDIG,"PMS, CDIG, IDIG"
-C-030,Wolverne Integrity Services Corp.,integrity,Small,SK,Canada,Union,A,"SK, MB",IDIG,"PMS, CDIG, IDIG"
-C-031,Tamberlin Integrity Services Ltd.,integrity,Small,ON,Canada,Mixed,A,"ON, GL",IDIG,"PMS, CDIG, IDIG"
-C-032,Yarrowmere Hydrovac & Integrity LP,integrity,Mid,AB,Canada,Non-union,A,"AB, SK, BC, GL",IDIG,"PMS, CDIG, IDIG"
-C-033,Coldvarr Excavating LP,integrity,Small,SK,Canada,Union,A,"SK, MB",IDIG,"CDIG, IDIG"
-C-034,Nettlemoor Integrity Services Ltd.,integrity,Small,ON,Canada,Union,B,ON,IDIG,"PMS, IDIG"
-C-035,Lindarra Hydrovac & Integrity Corp.,integrity,Mid,GC,United States,Union,C,"MB, ON, GL, GC",IDIG,"PMS, CDIG, IDIG"
-C-036,Valmora Geotechnical Contractors Inc.,civil,Small,GL,United States,Union,A,"MB, GL",GEO,"GEO, HYD"
-C-037,Mistvane Earthworks LP,civil,Large,SK,Canada,Union,A,"AB, SK, MB, BC, GC",GEO,"PMS, GEO, HYD"
-C-038,Farrowind Geotechnical Contractors Corp.,civil,Mid,SK,Canada,Non-union,A,"SK, ON, BC, GL",GEO,"PMS, GEO, HYD"
-C-039,Delvanth Earthworks Ltd.,civil,Mid,AB,Canada,Union,A,"AB, SK",GEO,"PMS, GEO, HYD"
-C-040,Selvane Geotechnical Contractors Ltd.,civil,Mid,ON,Canada,Union,B,"ON, GL, GC",GEO,"GEO, HYD"
-C-041,Glenvarr Industrial Cleaning Ltd.,tank,Large,GC,United States,Mixed,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
-C-042,Zenvarre Industrial Coatings LP,tank,Mid,GC,United States,Non-union,B,"MB, GL, GC",TANK,TANK
-C-043,Morvanth Tank & Vessel LP,tank,Mid,ON,Canada,Union,A,"AB, ON",TANK,TANK
-C-044,Quillmar Industrial Coatings Ltd.,tank,Large,GC,United States,Non-union,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
-C-045,Tarnwick Tank & Vessel Corp.,tank,Large,AB,Canada,Non-union,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
-C-046,Larkhollow Industrial Cleaning Ltd.,tank,Mid,GC,United States,Non-union,A,"MB, GC",TANK,TANK
-C-047,Branvale Industrial Coatings Corp.,tank,Mid,GL,United States,Union,A,"AB, SK, ON, BC, GL",TANK,TANK
-C-048,Rosholm Tank Services Ltd.,tank,Large,ON,Canada,Non-union,B,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
-C-049,Lormont General Contractors Inc.,general,Small,SK,Canada,Mixed,A,"SK, MB",PMS,"PMS, GEO, HYD"
-C-050,Korrindale Field Services Ltd.,general,Large,BC,Canada,Non-union,B,"SK, BC, GL, GC",CORE,"CORE, PMS, GEO"
-C-051,Quarrymere General Contractors LP,general,Mid,AB,Canada,Union,C,"AB, MB",PMS,"PMS, GEO"
-C-052,Ulvarne Field Services Ltd.,general,Large,SK,Canada,Union,A,"SK, ON, BC, GC",CORE,"CORE, PMS, GEO"
+ContractorID,ContractorName,ShortName,Archetype,SizeTier,HQRegionID,Country,UnionStatus,FinancialHealth,ServiceRegions,PrimaryCategoryID,CategoryIDs
+C-001,Ravenmoor Energy Constructors Inc.,Ravenmoor,mainline,Large,BC,Canada,Union,B,"SK, BC",MAJ,MAJ
+C-002,Pellandor Energy Constructors Corp.,Pellandor,mainline,Large,AB,Canada,Mixed,A,"AB, SK, ON, GL, GC",MAJ,MAJ
+C-003,Darrowmere Pipeline Constructors Corp.,Darrowmere,mainline,Large,AB,Canada,Union,B,"AB, SK, MB, BC",MAJ,MAJ
+C-004,Stonevarr Energy Constructors Ltd.,Stonevarr,mainline,Large,ON,Canada,Mixed,B,"MB, ON, BC",MAJ,MAJ
+C-005,Cindermere Mainline Contractors Corp.,Cindermere,mainline,Mid,AB,Canada,Union,B,"AB, MB",MAJ,MAJ
+C-006,Northvane Mainline Contractors Corp.,Northvane,mainline,Mid,GL,United States,Union,B,"GL, GC",MAJ,"MAJ, CORE"
+C-007,Blackmarr Process Constructors Inc.,Blackmarr,facility,Small,MB,Canada,Mixed,B,MB,CORE,"CORE, COMM"
+C-008,Greyhollow Process Constructors Corp.,Greyhollow,facility,Small,ON,Canada,Union,A,"AB, ON",CORE,"CORE, ELEC, COMM"
+C-009,Pinevarre Industrial Constructors LP,Pinevarre,facility,Mid,AB,Canada,Union,B,"AB, MB",CORE,"CORE, COMM"
+C-010,Torvane Facility Construction Ltd.,Torvane,facility,Mid,AB,Canada,Union,A,"AB, GL",CORE,"CORE, COMM"
+C-011,Orwyn Facility Construction Ltd.,Orwyn,facility,Mid,GC,United States,Union,B,"ON, GL, GC",CORE,"CORE, COMM"
+C-012,Kestrelmere Trenchless Ltd.,Kestrelmere,hdd,Mid,ON,Canada,Union,A,"SK, MB, ON",HDD,HDD
+C-013,Arvane Trenchless Ltd.,Arvane,hdd,Mid,AB,Canada,Mixed,A,"AB, SK, ON, BC",HDD,HDD
+C-014,Marrowdale HDD Services Inc.,Marrowdale,hdd,Large,BC,Canada,Non-union,A,"SK, ON, BC, GC",HDD,HDD
+C-015,Ironmere Directional Drilling Corp.,Ironmere,hdd,Mid,AB,Canada,Union,A,"AB, GL, GC",HDD,HDD
+C-016,Duskholm Directional Drilling LP,Duskholm,hdd,Small,MB,Canada,Union,A,"MB, GL",HDD,HDD
+C-017,Kelvarra Line Intervention Ltd.,Kelvarra,hottap,Large,SK,Canada,Non-union,C,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
+C-018,Saltmere Line Intervention Corp.,Saltmere,hottap,Mid,AB,Canada,Union,B,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
+C-019,Belmarr Line Intervention Inc.,Belmarr,hottap,Small,AB,Canada,Non-union,B,"AB, SK, MB, ON, BC, GL, GC",HOT,HOT
+C-020,Wexmoor Power & Controls LP,Wexmoor,electrical,Large,SK,Canada,Union,C,"AB, SK, MB, BC, GC",ELEC,"ELEC, COMM"
+C-021,Redvarra Power & Controls Inc.,Redvarra,electrical,Mid,AB,Canada,Union,B,"AB, GL",ELEC,ELEC
+C-022,Hollowmere Electrical Contractors Ltd.,Hollowmere,electrical,Mid,SK,Canada,Union,A,"AB, SK, MB, GL",ELEC,"ELEC, COMM"
+C-023,Halvorne Electrical Contractors LP,Halvorne,electrical,Large,GL,United States,Non-union,A,"ON, BC, GL, GC",ELEC,"ELEC, COMM"
+C-024,Whitlarn Electric Corp.,Whitlarn,electrical,Mid,MB,Canada,Non-union,B,"MB, GL",ELEC,ELEC
+C-025,Varrick Electrical Contractors LP,Varrick,electrical,Mid,AB,Canada,Mixed,B,"AB, SK",ELEC,ELEC
+C-026,Emberlyn Commissioning Services Corp.,Emberlyn,commissioning,Mid,GL,United States,Union,B,"MB, ON, GL, GC",COMM,COMM
+C-027,Elkhaven Startup Services Corp.,Elkhaven,commissioning,Small,SK,Canada,Union,B,"AB, SK",COMM,COMM
+C-028,Rimewood Excavating LP,Rimewood,integrity,Large,AB,Canada,Union,A,"AB, MB, BC, GC",IDIG,"PMS, CDIG, IDIG"
+C-029,Jessamyr Integrity Services Ltd.,Jessamyr,integrity,Mid,GL,United States,Union,A,"ON, GL",IDIG,"PMS, CDIG, IDIG"
+C-030,Wolverne Integrity Services Corp.,Wolverne,integrity,Small,SK,Canada,Union,A,"SK, MB",IDIG,"PMS, CDIG, IDIG"
+C-031,Tamberlin Integrity Services Ltd.,Tamberlin,integrity,Small,ON,Canada,Mixed,A,"ON, GL",IDIG,"PMS, CDIG, IDIG"
+C-032,Yarrowmere Hydrovac & Integrity LP,Yarrowmere,integrity,Mid,AB,Canada,Non-union,A,"AB, SK, BC, GL",IDIG,"PMS, CDIG, IDIG"
+C-033,Coldvarr Excavating LP,Coldvarr,integrity,Small,SK,Canada,Union,A,"SK, MB",IDIG,"CDIG, IDIG"
+C-034,Nettlemoor Integrity Services Ltd.,Nettlemoor,integrity,Small,ON,Canada,Union,B,ON,IDIG,"PMS, IDIG"
+C-035,Lindarra Hydrovac & Integrity Corp.,Lindarra,integrity,Mid,GC,United States,Union,C,"MB, ON, GL, GC",IDIG,"PMS, CDIG, IDIG"
+C-036,Valmora Geotechnical Contractors Inc.,Valmora,civil,Small,GL,United States,Union,A,"MB, GL",GEO,"GEO, HYD"
+C-037,Mistvane Earthworks LP,Mistvane,civil,Large,SK,Canada,Union,A,"AB, SK, MB, BC, GC",GEO,"PMS, GEO, HYD"
+C-038,Farrowind Geotechnical Contractors Corp.,Farrowind,civil,Mid,SK,Canada,Non-union,A,"SK, ON, BC, GL",GEO,"PMS, GEO, HYD"
+C-039,Delvanth Earthworks Ltd.,Delvanth,civil,Mid,AB,Canada,Union,A,"AB, SK",GEO,"PMS, GEO, HYD"
+C-040,Selvane Geotechnical Contractors Ltd.,Selvane,civil,Mid,ON,Canada,Union,B,"ON, GL, GC",GEO,"GEO, HYD"
+C-041,Glenvarr Industrial Cleaning Ltd.,Glenvarr,tank,Large,GC,United States,Mixed,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
+C-042,Zenvarre Industrial Coatings LP,Zenvarre,tank,Mid,GC,United States,Non-union,B,"MB, GL, GC",TANK,TANK
+C-043,Morvanth Tank & Vessel LP,Morvanth,tank,Mid,ON,Canada,Union,A,"AB, ON",TANK,TANK
+C-044,Quillmar Industrial Coatings Ltd.,Quillmar,tank,Large,GC,United States,Non-union,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
+C-045,Tarnwick Tank & Vessel Corp.,Tarnwick,tank,Large,AB,Canada,Non-union,A,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
+C-046,Larkhollow Industrial Cleaning Ltd.,Larkhollow,tank,Mid,GC,United States,Non-union,A,"MB, GC",TANK,TANK
+C-047,Branvale Industrial Coatings Corp.,Branvale,tank,Mid,GL,United States,Union,A,"AB, SK, ON, BC, GL",TANK,TANK
+C-048,Rosholm Tank Services Ltd.,Rosholm,tank,Large,ON,Canada,Non-union,B,"AB, SK, MB, ON, BC, GL, GC",TANK,TANK
+C-049,Lormont General Contractors Inc.,Lormont,general,Small,SK,Canada,Mixed,A,"SK, MB",PMS,"PMS, GEO, HYD"
+C-050,Korrindale Field Services Ltd.,Korrindale,general,Large,BC,Canada,Non-union,B,"SK, BC, GL, GC",CORE,"CORE, PMS, GEO"
+C-051,Quarrymere General Contractors LP,Quarrymere,general,Mid,AB,Canada,Union,C,"AB, MB",PMS,"PMS, GEO"
+C-052,Ulvarne Field Services Ltd.,Ulvarne,general,Large,SK,Canada,Union,A,"SK, ON, BC, GC",CORE,"CORE, PMS, GEO"

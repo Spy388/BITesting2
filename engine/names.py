@@ -33,13 +33,14 @@ PROJECT_CODENAMES = [
     "Dunlin", "Equinox", "Foxglove", "Granite", "Heron", "Indigo", "Jasper", "Kingfisher",
 ]
 
+# (id, name, region, tanks, latitude, longitude): made-up terminals at made-up points near their region's map point
 TERMINALS = [
-    ("TRM-01", "Quillmoor Terminal", "AB", 18),
-    ("TRM-02", "Ravenstone Terminal", "AB", 12),
-    ("TRM-03", "Elkhollow Terminal", "SK", 10),
-    ("TRM-04", "Marrowfield Terminal", "MB", 9),
-    ("TRM-05", "Lindenmere Terminal", "ON", 8),
-    ("TRM-06", "Saltreach Terminal", "GC", 14),
+    ("TRM-01", "Quillmoor Terminal", "AB", 18, 53.9, -112.4),
+    ("TRM-02", "Ravenstone Terminal", "AB", 12, 52.4, -113.9),
+    ("TRM-03", "Elkhollow Terminal", "SK", 10, 50.7, -104.9),
+    ("TRM-04", "Marrowfield Terminal", "MB", 9, 49.6, -99.4),
+    ("TRM-05", "Lindenmere Terminal", "ON", 8, 43.6, -81.3),
+    ("TRM-06", "Saltreach Terminal", "GC", 14, 30.1, -95.3),
 ]
 
 OEMS = {
